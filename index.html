@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SWIG Cliff</title>
+<meta name="description" content="Which KiCad Plugin and Content Manager plugins declare an IPC build before KiCad 11 marks SWIG plugins incompatible. A nightly board of the official index plus a check of your own installed_packages.json.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <div class="brand">
+      <h1>SWIG Cliff</h1>
+      <span class="tag">KiCad plugin readiness for the SWIG-to-IPC switch</span>
+    </div>
+    <p class="lede">KiCad's development branch, which becomes KiCad 11, marks every plugin that uses the old SWIG Python runtime as incompatible. KiCad 11 is not released yet, so this can still change. This page shows which plugins in the official Plugin and Content Manager (PCM) index declare an IPC build, and checks the plugins installed on your machine.</p>
+    <div class="asof" id="asof">Loading data...</div>
+  </header>
+
+  <div id="banner" class="banner" role="status" hidden></div>
+
+  <section class="hero" aria-labelledby="hero-big">
+    <div class="big" id="hero-big">Loading the board...</div>
+    <div class="stats" id="hero-stats"></div>
+    <p class="caveat">Index status is what plugin authors declared in the official index, not a test that a plugin works. "IPC build in index" means at least one version declares <code>runtime: ipc</code> and a KiCad version range that includes 11.0. A missing runtime counts as SWIG, as the PCM schema says.</p>
+  </section>
+
+  <nav class="tabs" role="tablist" aria-label="Sections">
+    <button role="tab" id="tab-board" aria-controls="panel-board" aria-selected="true">All plugins</button>
+    <button role="tab" id="tab-check" aria-controls="panel-check" aria-selected="false" tabindex="-1">Check my plugins</button>
+  </nav>
+
+  <section class="panel" id="panel-board" role="tabpanel" aria-labelledby="tab-board">
+    <div class="card">
+      <h2>IPC adoption in the official index</h2>
+      <p class="sub" id="trend-sub">Plugins by declared runtime, judged by the KiCad 11 rule.</p>
+      <div class="legend" id="trend-legend"></div>
+      <div class="chart-box" id="trend"></div>
+      <details class="more">
+        <summary>Show the numbers as a table</summary>
+        <div class="table-scroll" style="margin-top:8px"><table class="board" id="trend-table" style="min-width:420px"></table></div>
+      </details>
+    </div>
+
+    <div class="filters" role="search">
+      <label>Search
+        <input type="search" id="f-q" placeholder="name, identifier, tag" autocomplete="off">
+      </label>
+      <label>Status
+        <select id="f-status">
+          <option value="all">All</option>
+          <option value="at-risk">No IPC build or check</option>
+          <option value="no-ipc">No IPC build in index</option>
+          <option value="check">Check</option>
+          <option value="ipc">IPC build in index</option>
+        </select>
+      </label>
+      <label>Kind
+        <select id="f-category">
+          <option value="all">All</option>
+          <option value="general">General</option>
+          <option value="fab">Fabrication</option>
+        </select>
+      </label>
+      <label>Hosted on
+        <select id="f-host">
+          <option value="all">Anywhere</option>
+          <option value="github">GitHub</option>
+          <option value="gitlab">GitLab</option>
+          <option value="other">Elsewhere</option>
+        </select>
+      </label>
+      <label class="inline"><input type="checkbox" id="f-alt"> Has a known alternative</label>
+      <label class="inline"><input type="checkbox" id="f-issue"> Has an open issue or PR mentioning IPC or SWIG</label>
+      <label class="inline"><input type="checkbox" id="f-archived"> Archived repo</label>
+      <span class="count" id="f-count" aria-live="polite"></span>
+    </div>
+    <p class="small" id="gh-note"></p>
+    <div class="table-scroll">
+      <table class="board" id="board">
+        <thead>
+          <tr>
+            <th scope="col" data-sort="name"><button type="button">Plugin</button></th>
+            <th scope="col" data-sort="status"><button type="button">Status for KiCad 11</button></th>
+            <th scope="col">Newest version</th>
+            <th scope="col" data-sort="stars" class="num"><button type="button">Stars</button></th>
+            <th scope="col" data-sort="pushed"><button type="button">Last push</button></th>
+            <th scope="col" data-sort="issues"><button type="button">Issues / PRs (IPC, SWIG)</button></th>
+            <th scope="col">Known alternatives</th>
+            <th scope="col"><span class="visually-hidden">Details</span></th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p class="small">Default order: plugins with no IPC build (or needing a check) first, most GitHub stars first. Click a column to sort. Plugin authors porting to IPC: see <a href="https://dev-docs.kicad.org/en/apis-and-binding/ipc-api/for-addon-developers/">KiCad's IPC API guide for add-on developers</a> and <a href="https://github.com/N-Combinator/swig2ipc">swig2ipc</a>, a tool that maps SWIG calls in your source to IPC equivalents (a new third-party project, first published in September 2026, that we have not reviewed). The issues column lists open issues and PRs whose title mentions IPC, SWIG or KiCad 11; not every one is porting work.</p>
+  </section>
+
+  <section class="panel" id="panel-check" role="tabpanel" aria-labelledby="tab-check" hidden>
+    <div class="steps">
+      <div class="card">
+        <h2>1. Find your installed_packages.json</h2>
+        <p class="sub">KiCad lists the plugins you installed from the PCM in this file, in its settings folder (not in 3rdparty).</p>
+        <div class="filters" style="margin:0">
+          <label>Your system
+            <select id="os">
+              <option value="">Show all</option>
+              <option value="windows">Windows</option>
+              <option value="macos">macOS</option>
+              <option value="linux">Linux</option>
+              <option value="flatpak">Linux (Flatpak)</option>
+            </select>
+          </label>
+          <label>KiCad version
+            <select id="kver">
+              <option value="10.0">10.0</option>
+              <option value="9.0">9.0</option>
+              <option value="8.0">8.0 (no IPC API)</option>
+              <option value="10.99">10.99 nightly</option>
+            </select>
+          </label>
+        </div>
+        <div id="paths"></div>
+        <p class="small">If you set <code>KICAD_CONFIG_HOME</code>, the file is in that folder instead. Your system choice is also used to flag IPC builds that are only declared for other systems, and your KiCad version to work out whether its Plugin and Content Manager can offer an IPC build as an update now. IPC plugins need KiCad 9.0 or newer, so on KiCad 8.0 the check only says what to do after you upgrade.</p>
+      </div>
+      <div class="card">
+        <h2>2. Drop it here, or paste</h2>
+        <p class="sub">The file is read in your browser and goes nowhere. You can also paste plugin identifiers (like <code>com.github.yaqwsx.kikit</code>) or folder names from <code>3rdparty/plugins</code>, one per line, or a directory listing of that folder. Lines that do not match a plugin are listed separately and are not counted. A paste cannot show which version of a plugin you have installed, so a pasted plugin that has an IPC build in the index is shown as <strong>Check: IPC build in index, confirm your installed version</strong>, never as a calm result; its row names the IPC builds to look for. To see your installed versions, drop <code>installed_packages.json</code> instead. If a line also holds anything else, such as a version number or a note, we do not read that text; its row gets a note that quotes it. Paste either the whole file on its own (a code fence around it is fine) or a plain list, not both: a paste that mixes <code>installed_packages.json</code> with other text is refused, and nothing in it is checked.</p>
+        <div class="drop" id="drop">Drop <code>installed_packages.json</code> here, or <label style="display:inline"><span class="visually-hidden">Choose file</span><input type="file" id="file" accept=".json,application/json"></label></div>
+        <label for="paste" class="visually-hidden">Paste installed_packages.json or plugin identifiers</label>
+        <textarea id="paste" spellcheck="false" placeholder='{"packages": [ ... ]}  or one identifier per line'></textarea>
+        <div class="row-actions">
+          <button class="btn primary" id="run" type="button">Check</button>
+          <button class="btn" id="sample" type="button">Try a sample</button>
+          <button class="btn" id="clear" type="button">Clear</button>
+        </div>
+        <p class="small" id="paste-kver" aria-live="polite"></p>
+      </div>
+    </div>
+    <div id="results" aria-live="polite"></div>
+  </section>
+
+  <footer class="site">
+    <h2>About this data</h2>
+    <p>A nightly GitHub Action fetches the official index the way KiCad does (<code>repository.kicad.org/repository.json</code>, then the packages file it names, with its sha256 checked), applies KiCad 11's rule from KiCad's own source, and adds stars, last push, archived flag and open issue or PR titles mentioning IPC, SWIG or KiCad 11 for GitHub-hosted plugins. The trend before the first nightly run is rebuilt from weekly snapshots of the index's git history. Known alternatives come from a hand-curated <code>alternatives.yaml</code>; corrections and additions are welcome as pull requests.</p>
+    <p>Not covered: plugins outside the official index (other repositories, hand-installed plugins), whether a plugin actually works, and closed or merged issues and PRs. Sources: <a href="https://go.kicad.org/pcm/schemas/v1">PCM schema</a> ("Assumed to be swig if absent"), <a href="https://dev-docs.kicad.org/en/apis-and-binding/pcbnew/">KiCad dev docs on the SWIG bindings</a>, <a href="https://groups.google.com/a/kicad.org/g/devlist/c/26mkQwTpJac">KiCad developers list</a>.</p>
+    <p>Built with AI agents (Claude Code) as part of the larcx-idea open-source factory. Not affiliated with the KiCad project. <a href="https://github.com/larcx-idea/swig-cliff">Source, issues and corrections on GitHub</a>.</p>
+  </footer>
+</div>
+<script type="module">
+  // A dynamic import, so a module that fails to load or parse in this browser shows an
+  // error instead of leaving the page on "Loading data..." with no message.
+  const fail = (e) => {
+    const msg = `The page could not start in this browser (${(e && e.message) || e}). Nothing here says any plugin is fine. Try a current version of Firefox, Chrome, Edge or Safari.`;
+    const b = document.getElementById('banner');
+    b.hidden = false;
+    b.className = 'banner error';
+    b.setAttribute('role', 'alert');
+    b.textContent = msg;
+    document.getElementById('asof').textContent = 'Not loaded.';
+    document.getElementById('hero-big').textContent = 'The page could not start, so nothing was loaded.';
+    const r = document.getElementById('results');
+    if (r) r.textContent = msg;
+  };
+  import('./js/app.mjs')
+    .then((m) => m.boot({ doc: document, win: window, fetchFn: window.fetch.bind(window) }))
+    .catch(fail);
+</script>
+<script nomodule>
+  document.getElementById('banner').hidden = false;
+  document.getElementById('banner').className = 'banner error';
+  document.getElementById('banner').textContent = 'This browser is too old to run this page. Nothing here says any plugin is fine. Try a current version of Firefox, Chrome, Edge or Safari.';
+  document.getElementById('asof').textContent = 'Not loaded.';
+  document.getElementById('hero-big').textContent = 'The page could not start, so nothing was loaded.';
+</script>
+</body>
+</html>

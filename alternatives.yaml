@@ -1,0 +1,174 @@
+# Things that may replace a PCM plugin once KiCad 11 drops SWIG plugins.
+#
+# Add or fix an entry with a pull request. Keep it factual and link a source that shows
+# the claim (release notes, docs, the PR itself, a forum post by the author).
+#
+# Key: the plugin's identifier exactly as in the official index (see the board).
+# Each alternative:
+#   kind:    built-in   | a KiCad feature (say which version and menu)
+#            ipc-plugin | another plugin in the official index; give its `identifier` and
+#                       | the page shows that plugin's live index status next to it
+#            fork       | a fork or branch with an IPC build that is not in the index
+#            pr         | an open pull request that ports the plugin to the IPC API
+#            other      | anything else (explain in `note`)
+#   name:    short label
+#   url:     where to get it or read about it (https)
+#   source:  link that backs the claim (https); can equal url
+#   covers:  full | partial   (use partial unless it really does the whole job)
+#   note:    one or two plain sentences, including caveats
+#   checked: YYYY-MM-DD, the day someone last checked the claim
+#
+# The page never treats an alternative as making a plugin "safe". It only lists them.
+
+x-fab-builtin: &fab-builtin
+  kind: built-in
+  name: "Jobsets and standard fabrication outputs (KiCad 9+)"
+  url: https://docs.kicad.org/10.0/en/kicad/kicad.html#jobsets
+  source: https://docs.kicad.org/10.0/en/kicad/kicad.html#plugin-content-manager
+  covers: partial
+  note: >-
+    KiCad's docs say fabrication plugins are typically not required because you can send
+    normal fabrication outputs. A jobset makes Gerbers, drill, position and BOM files in one
+    click, optionally zipped. It does not upload, quote or apply fab-specific tweaks.
+  checked: 2026-11-29
+
+x-fab-zipper: &fab-zipper
+  kind: ipc-plugin
+  identifier: com.github.g200kg.kicad-gerberzipper2
+  name: "Gerber Zipper 2"
+  url: https://github.com/g200kg/kicad-gerberzipper2
+  source: https://github.com/g200kg/kicad-gerberzipper2
+  covers: partial
+  note: >-
+    Generates Gerbers, ZIP, BOM and position files for PCB manufacturers. Check that it has
+    settings for your fab before you rely on it.
+  checked: 2026-11-29
+
+x-hide-refs: &hide-refs
+  kind: built-in
+  name: "Edit > Edit Text & Graphic Properties"
+  url: https://docs.kicad.org/10.0/en/pcbnew/pcbnew.html#pcbnew-edit-text-and-graphics-properties
+  source: https://docs.kicad.org/10.0/en/pcbnew/pcbnew.html#pcbnew-edit-text-and-graphics-properties
+  covers: partial
+  note: >-
+    The bulk edit dialog can set the visibility of footprint fields, filtered by layer,
+    reference or selection. It is a dialog rather than a one-click toggle.
+  checked: 2026-11-29
+
+x-via-stitching: &via-stitching
+  kind: ipc-plugin
+  identifier: com.github.jOaSbA.via-stitching
+  name: "Via Stitching (jOaSbA)"
+  url: https://github.com/jOaSbA/via-stitching
+  source: https://github.com/jOaSbA/via-stitching
+  covers: partial
+  note: Stitches copper zones together with a grid of vias on a chosen net.
+  checked: 2026-11-29
+
+x-via-patterns: &via-patterns
+  kind: ipc-plugin
+  identifier: com.github.adamws.kicad-via-patterns
+  name: "Via Patterns"
+  url: https://github.com/adamws/kicad-via-patterns
+  source: https://github.com/adamws/kicad-via-patterns
+  covers: partial
+  note: Adds vias in various patterns. Check that the pattern you need is there.
+  checked: 2026-11-29
+
+plugins:
+  org.openscopeproject.InteractiveHtmlBom:
+    - kind: pr
+      name: "PR #555: Add KiCad IPC API backend"
+      url: https://github.com/openscopeproject/InteractiveHtmlBom/pull/555
+      source: https://forum.kicad.info/t/72548
+      covers: partial
+      note: >-
+        Open pull request by mikelemo. Not merged or released in the index when checked, and
+        not tested by us, so we cannot say it covers everything the plugin does.
+      checked: 2026-11-29
+    - kind: fork
+      name: "mikelemo/InteractiveHtmlBom, branch ipc-api-support"
+      url: https://github.com/mikelemo/InteractiveHtmlBom/tree/ipc-api-support
+      source: https://forum.kicad.info/t/72548
+      covers: partial
+      note: >-
+        The branch testers were pointed to in the forum thread. Experimental and not tested
+        by us. Install it by
+        hand in the user plugins folder (not 3rdparty) and turn on Preferences > Plugins >
+        Enable KiCad API.
+      checked: 2026-11-29
+
+  com.github.MitjaNemec.ReplicateLayout:
+    - kind: built-in
+      name: "Multichannel layout: Tools > Multi-Channel > Repeat Layout (KiCad 9+)"
+      url: https://docs.kicad.org/10.0/en/pcbnew/pcbnew.html#multichannel
+      source: https://www.kicad.org/blog/2025/02/Version-9.0.0-Released/
+      covers: partial
+      note: >-
+        Copies the placement and routing of one channel to identical channels. The workflow
+        differs: each channel needs a placement rule area.
+      checked: 2026-11-29
+    - kind: ipc-plugin
+      identifier: com.github.mey-26.kicad-layout-clone
+      name: "Layout Clone"
+      url: https://github.com/MEY-26/kicad-layout-clone
+      source: https://github.com/MEY-26/kicad-layout-clone
+      covers: partial
+      note: >-
+        Copies repeated-circuit placement. When checked, the index declared it Windows only,
+        testing, and KiCad 10.0 at most, so it may not be offered in KiCad 11.
+      checked: 2026-11-29
+
+  com.github.joelsa.kicad-hide-references-plugin:
+    - *hide-refs
+
+  com.github.ulikoehler.kicad-bulk-hide-silkscreen-designators:
+    - *hide-refs
+
+  com.github.mitxela.kicad-round-tracks:
+    - kind: built-in
+      name: "Fillet Tracks and rounded track-corner modes"
+      url: https://docs.kicad.org/10.0/en/pcbnew/pcbnew.html#track_corner_mode
+      source: https://docs.kicad.org/10.0/en/pcbnew/pcbnew.html#track_corner_mode
+      covers: partial
+      note: >-
+        Route with rounded corners, or round selected corners afterwards with Fillet Tracks.
+        No whole-board subdivision like the plugin.
+      checked: 2026-11-29
+
+  com.github.MitjaNemec.Archive3DModels:
+    - kind: built-in
+      name: "Tools > Collect and Embed 3D Models"
+      url: https://docs.kicad.org/10.0/en/pcbnew/pcbnew.html#pcb-embedding-files
+      source: https://docs.kicad.org/10.0/en/pcbnew/pcbnew.html#pcb-embedding-files
+      covers: partial
+      note: >-
+        Embeds every referenced 3D model inside the board file instead of copying the models
+        to a project folder. Same goal (a self-contained project), different result.
+      checked: 2026-11-29
+
+  com.github.weirdgyn.viastitcher:
+    - *via-stitching
+    - *via-patterns
+
+  com.github.jsreynaud.kicad-action-scripts:
+    - kind: pr
+      name: "PR #98: Add IPC API port of ViaStitching and CircularZone"
+      url: https://github.com/jsreynaud/kicad-action-scripts/pull/98
+      source: https://github.com/jsreynaud/kicad-action-scripts/pull/98
+      covers: partial
+      note: Open pull request when checked. Ports two of the scripts in the package.
+      checked: 2026-11-29
+    - *via-stitching
+
+  com.github.bennymeg.JLC-Plugin-for-KiCad: [*fab-builtin, *fab-zipper]
+  com.github.pcbway.PCBWay-Fabrication-Toolkit-for-KiCad: [*fab-builtin, *fab-zipper]
+  com.github.pcbway.PCBWay-Plug-in-for-Kicad: [*fab-builtin, *fab-zipper]
+  com.github.aislerhq.PushForKiCad: [*fab-builtin, *fab-zipper]
+  com.github.Murali8051.Lioncircuits-PCB-Toolkit: [*fab-builtin, *fab-zipper]
+  com.github.aivon-pcba.Aivon-Fabrication-Toolkit-for-KiCad: [*fab-builtin, *fab-zipper]
+  com.github.aivon-pcba.aivon-plug-in-for-kicad: [*fab-builtin, *fab-zipper]
+  com.github.Huaqiu-Electronics.kicad-hqpcb-plugin: [*fab-builtin, *fab-zipper]
+  com.github.Huaqiu-Electronics.kicad-nextpcb-plugin: [*fab-builtin, *fab-zipper]
+  com.github.asukiaaa.gerber-to-order: [*fab-builtin, *fab-zipper]
+  sierra.kicad.order: [*fab-builtin, *fab-zipper]

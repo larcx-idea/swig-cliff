@@ -1,0 +1,865 @@
+{
+    "packages": [
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "name": "IPC Plain",
+            "description": "IPC Plain (fixture)",
+            "description_full": "IPC Plain (fixture)",
+            "identifier": "org.example.ipc-plain",
+            "type": "plugin",
+            "author": {
+                "name": "Fixture Author",
+                "contact": {
+                    "web": "https://example.org"
+                }
+            },
+            "license": "MIT",
+            "resources": {
+                "homepage": "https://github.com/example/ipc-plain"
+            },
+            "versions": [
+                {
+                    "version": "2.0",
+                    "status": "stable",
+                    "kicad_version": "9.0",
+                    "download_url": "https://github.com/example/x/releases/download/v2.0/x.zip",
+                    "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                    "download_size": 1000,
+                    "install_size": 2000,
+                    "runtime": "ipc"
+                },
+                {
+                    "version": "1.0",
+                    "status": "stable",
+                    "kicad_version": "6.0",
+                    "download_url": "https://github.com/example/x/releases/download/v1.0/x.zip",
+                    "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                    "download_size": 1000,
+                    "install_size": 2000
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "name": "Absent Runtime",
+            "description": "Absent Runtime (fixture)",
+            "description_full": "Absent Runtime (fixture)",
+            "identifier": "org.example.absent",
+            "type": "plugin",
+            "author": {
+                "name": "Fixture Author",
+                "contact": {
+                    "web": "https://example.org"
+                }
+            },
+            "license": "MIT",
+            "resources": {
+                "homepage": "https://github.com/example/absent"
+            },
+            "versions": [
+                {
+                    "version": "1.2",
+                    "status": "stable",
+                    "kicad_version": "6.0",
+                    "download_url": "https://github.com/example/x/releases/download/v1.2/x.zip",
+                    "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                    "download_size": 1000,
+                    "install_size": 2000,
+                    "kicad_version_max": "10"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "name": "Swig Declared",
+            "description": "Swig Declared (fixture)",
+            "description_full": "Swig Declared (fixture)",
+            "identifier": "org.example.swig-declared",
+            "type": "plugin",
+            "author": {
+                "name": "Fixture Author",
+                "contact": {
+                    "web": "https://example.org"
+                }
+            },
+            "license": "MIT",
+            "resources": {
+                "homepage": "https://github.com/example/swig-declared"
+            },
+            "versions": [
+                {
+                    "version": "1.0",
+                    "status": "stable",
+                    "kicad_version": "8.0",
+                    "download_url": "https://github.com/example/x/releases/download/v1.0/x.zip",
+                    "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                    "download_size": 1000,
+                    "install_size": 2000,
+                    "runtime": "swig"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "name": "No Versions",
+            "description": "No Versions (fixture)",
+            "description_full": "No Versions (fixture)",
+            "identifier": "org.example.no-versions",
+            "type": "plugin",
+            "author": {
+                "name": "Fixture Author",
+                "contact": {
+                    "web": "https://example.org"
+                }
+            },
+            "license": "MIT",
+            "resources": {
+                "homepage": "https://github.com/example/no-versions"
+            },
+            "versions": []
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "name": "Package Level Runtime",
+            "description": "Package Level Runtime (fixture)",
+            "description_full": "Package Level Runtime (fixture)",
+            "identifier": "org.example.pkg-level",
+            "type": "plugin",
+            "author": {
+                "name": "Fixture Author",
+                "contact": {
+                    "web": "https://example.org"
+                }
+            },
+            "license": "MIT",
+            "resources": {
+                "homepage": "https://github.com/example/pkg-level"
+            },
+            "versions": [
+                {
+                    "version": "1.0",
+                    "status": "stable",
+                    "kicad_version": "9.0",
+                    "download_url": "https://github.com/example/x/releases/download/v1.0/x.zip",
+                    "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                    "download_size": 1000,
+                    "install_size": 2000
+                }
+            ],
+            "runtime": "ipc"
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "name": "IPC Max Ten",
+            "description": "IPC Max Ten (fixture)",
+            "description_full": "IPC Max Ten (fixture)",
+            "identifier": "org.example.ipc-max10",
+            "type": "plugin",
+            "author": {
+                "name": "Fixture Author",
+                "contact": {
+                    "web": "https://example.org"
+                }
+            },
+            "license": "MIT",
+            "resources": {
+                "homepage": "https://github.com/example/ipc-max10"
+            },
+            "versions": [
+                {
+                    "version": "0.3",
+                    "status": "stable",
+                    "kicad_version": "10.0",
+                    "download_url": "https://github.com/example/x/releases/download/v0.3/x.zip",
+                    "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                    "download_size": 1000,
+                    "install_size": 2000,
+                    "runtime": "ipc",
+                    "kicad_version_max": "10.0"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "name": "IPC Max Nightly",
+            "description": "IPC Max Nightly (fixture)",
+            "description_full": "IPC Max Nightly (fixture)",
+            "identifier": "org.example.ipc-max10-99",
+            "type": "plugin",
+            "author": {
+                "name": "Fixture Author",
+                "contact": {
+                    "web": "https://example.org"
+                }
+            },
+            "license": "MIT",
+            "resources": {
+                "homepage": "https://github.com/example/ipc-max10-99"
+            },
+            "versions": [
+                {
+                    "version": "0.4",
+                    "status": "stable",
+                    "kicad_version": "10.0",
+                    "download_url": "https://github.com/example/x/releases/download/v0.4/x.zip",
+                    "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                    "download_size": 1000,
+                    "install_size": 2000,
+                    "runtime": "ipc",
+                    "kicad_version_max": "10.99"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "name": "IPC Max Eleven",
+            "description": "IPC Max Eleven (fixture)",
+            "description_full": "IPC Max Eleven (fixture)",
+            "identifier": "org.example.ipc-max11",
+            "type": "plugin",
+            "author": {
+                "name": "Fixture Author",
+                "contact": {
+                    "web": "https://example.org"
+                }
+            },
+            "license": "MIT",
+            "resources": {
+                "homepage": "https://github.com/example/ipc-max11"
+            },
+            "versions": [
+                {
+                    "version": "0.5",
+                    "status": "stable",
+                    "kicad_version": "10.0",
+                    "download_url": "https://github.com/example/x/releases/download/v0.5/x.zip",
+                    "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                    "download_size": 1000,
+                    "install_size": 2000,
+                    "runtime": "ipc",
+                    "kicad_version_max": "11"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "name": "IPC Min Twelve",
+            "description": "IPC Min Twelve (fixture)",
+            "description_full": "IPC Min Twelve (fixture)",
+            "identifier": "org.example.ipc-min12",
+            "type": "plugin",
+            "author": {
+                "name": "Fixture Author",
+                "contact": {
+                    "web": "https://example.org"
+                }
+            },
+            "license": "MIT",
+            "resources": {
+                "homepage": "https://github.com/example/ipc-min12"
+            },
+            "versions": [
+                {
+                    "version": "0.6",
+                    "status": "stable",
+                    "kicad_version": "12.0",
+                    "download_url": "https://github.com/example/x/releases/download/v0.6/x.zip",
+                    "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                    "download_size": 1000,
+                    "install_size": 2000,
+                    "runtime": "ipc"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "name": "IPC Deprecated",
+            "description": "IPC Deprecated (fixture)",
+            "description_full": "IPC Deprecated (fixture)",
+            "identifier": "org.example.ipc-deprecated",
+            "type": "plugin",
+            "author": {
+                "name": "Fixture Author",
+                "contact": {
+                    "web": "https://example.org"
+                }
+            },
+            "license": "MIT",
+            "resources": {
+                "homepage": "https://github.com/example/ipc-deprecated"
+            },
+            "versions": [
+                {
+                    "version": "2.0",
+                    "status": "deprecated",
+                    "kicad_version": "9.0",
+                    "download_url": "https://github.com/example/x/releases/download/v2.0/x.zip",
+                    "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                    "download_size": 1000,
+                    "install_size": 2000,
+                    "runtime": "ipc"
+                },
+                {
+                    "version": "1.0",
+                    "status": "stable",
+                    "kicad_version": "6.0",
+                    "download_url": "https://github.com/example/x/releases/download/v1.0/x.zip",
+                    "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                    "download_size": 1000,
+                    "install_size": 2000
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "name": "Runtime Upper",
+            "description": "Runtime Upper (fixture)",
+            "description_full": "Runtime Upper (fixture)",
+            "identifier": "org.example.runtime-upper",
+            "type": "plugin",
+            "author": {
+                "name": "Fixture Author",
+                "contact": {
+                    "web": "https://example.org"
+                }
+            },
+            "license": "MIT",
+            "resources": {
+                "homepage": "https://github.com/example/runtime-upper"
+            },
+            "versions": [
+                {
+                    "version": "1.0",
+                    "status": "stable",
+                    "kicad_version": "9.0",
+                    "download_url": "https://github.com/example/x/releases/download/v1.0/x.zip",
+                    "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                    "download_size": 1000,
+                    "install_size": 2000,
+                    "runtime": "IPC"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "name": "Runtime Null",
+            "description": "Runtime Null (fixture)",
+            "description_full": "Runtime Null (fixture)",
+            "identifier": "org.example.runtime-null",
+            "type": "plugin",
+            "author": {
+                "name": "Fixture Author",
+                "contact": {
+                    "web": "https://example.org"
+                }
+            },
+            "license": "MIT",
+            "resources": {
+                "homepage": "https://github.com/example/runtime-null"
+            },
+            "versions": [
+                {
+                    "version": "1.0",
+                    "status": "stable",
+                    "kicad_version": "9.0",
+                    "download_url": "https://github.com/example/x/releases/download/v1.0/x.zip",
+                    "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                    "download_size": 1000,
+                    "install_size": 2000,
+                    "runtime": null
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "name": "Newest Swig",
+            "description": "Newest Swig (fixture)",
+            "description_full": "Newest Swig (fixture)",
+            "identifier": "org.example.newest-swig",
+            "type": "plugin",
+            "author": {
+                "name": "Fixture Author",
+                "contact": {
+                    "web": "https://example.org"
+                }
+            },
+            "license": "MIT",
+            "resources": {
+                "homepage": "https://github.com/example/newest-swig"
+            },
+            "versions": [
+                {
+                    "version": "3.0",
+                    "status": "stable",
+                    "kicad_version": "9.0",
+                    "download_url": "https://github.com/example/x/releases/download/v3.0/x.zip",
+                    "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                    "download_size": 1000,
+                    "install_size": 2000,
+                    "runtime": "swig"
+                },
+                {
+                    "version": "2.0",
+                    "status": "stable",
+                    "kicad_version": "9.0",
+                    "download_url": "https://github.com/example/x/releases/download/v2.0/x.zip",
+                    "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                    "download_size": 1000,
+                    "install_size": 2000,
+                    "runtime": "ipc"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "name": "IPC Testing Windows",
+            "description": "IPC Testing Windows (fixture)",
+            "description_full": "IPC Testing Windows (fixture)",
+            "identifier": "org.example.ipc-testing-windows",
+            "type": "plugin",
+            "author": {
+                "name": "Fixture Author",
+                "contact": {
+                    "web": "https://example.org"
+                }
+            },
+            "license": "MIT",
+            "resources": {
+                "homepage": "https://github.com/example/ipc-testing-windows"
+            },
+            "versions": [
+                {
+                    "version": "0.2",
+                    "status": "testing",
+                    "kicad_version": "10.0",
+                    "download_url": "https://github.com/example/x/releases/download/v0.2/x.zip",
+                    "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                    "download_size": 1000,
+                    "install_size": 2000,
+                    "runtime": "ipc",
+                    "platforms": [
+                        "windows"
+                    ]
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "name": "Unsorted Versions",
+            "description": "Unsorted Versions (fixture)",
+            "description_full": "Unsorted Versions (fixture)",
+            "identifier": "org.example.unsorted",
+            "type": "plugin",
+            "author": {
+                "name": "Fixture Author",
+                "contact": {
+                    "web": "https://example.org"
+                }
+            },
+            "license": "MIT",
+            "resources": {
+                "homepage": "https://github.com/example/unsorted"
+            },
+            "versions": [
+                {
+                    "version": "1.0",
+                    "status": "stable",
+                    "kicad_version": "6.0",
+                    "download_url": "https://github.com/example/x/releases/download/v1.0/x.zip",
+                    "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                    "download_size": 1000,
+                    "install_size": 2000
+                },
+                {
+                    "version": "1.10",
+                    "status": "stable",
+                    "kicad_version": "9.0",
+                    "download_url": "https://github.com/example/x/releases/download/v1.10/x.zip",
+                    "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                    "download_size": 1000,
+                    "install_size": 2000,
+                    "runtime": "ipc"
+                },
+                {
+                    "version": "1.9",
+                    "status": "stable",
+                    "kicad_version": "6.0",
+                    "download_url": "https://github.com/example/x/releases/download/v1.9/x.zip",
+                    "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                    "download_size": 1000,
+                    "install_size": 2000
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "name": "Epoch Versions",
+            "description": "Epoch Versions (fixture)",
+            "description_full": "Epoch Versions (fixture)",
+            "identifier": "org.example.epoch",
+            "type": "plugin",
+            "author": {
+                "name": "Fixture Author",
+                "contact": {
+                    "web": "https://example.org"
+                }
+            },
+            "license": "MIT",
+            "resources": {
+                "homepage": "https://github.com/example/epoch"
+            },
+            "versions": [
+                {
+                    "version": "9.0",
+                    "status": "stable",
+                    "kicad_version": "6.0",
+                    "download_url": "https://github.com/example/x/releases/download/v9.0/x.zip",
+                    "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                    "download_size": 1000,
+                    "install_size": 2000,
+                    "runtime": "swig"
+                },
+                {
+                    "version": "0.1",
+                    "status": "stable",
+                    "kicad_version": "9.0",
+                    "download_url": "https://github.com/example/x/releases/download/v0.1/x.zip",
+                    "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                    "download_size": 1000,
+                    "install_size": 2000,
+                    "runtime": "ipc",
+                    "version_epoch": 1
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "name": "Fab Category",
+            "description": "Fab Category (fixture)",
+            "description_full": "Fab Category (fixture)",
+            "identifier": "org.example.fab",
+            "type": "plugin",
+            "author": {
+                "name": "Fixture Author",
+                "contact": {
+                    "web": "https://example.org"
+                }
+            },
+            "license": "MIT",
+            "resources": {
+                "Github": "https://github.com/sponsors/example",
+                "repository": "https://gitlab.com/example/group/fab-tool"
+            },
+            "versions": [
+                {
+                    "version": "1.0",
+                    "status": "stable",
+                    "kicad_version": "7.0",
+                    "download_url": "https://github.com/example/x/releases/download/v1.0/x.zip",
+                    "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                    "download_size": 1000,
+                    "install_size": 2000
+                }
+            ],
+            "category": "fab"
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "name": "Fab Type V2",
+            "description": "Fab Type V2 (fixture)",
+            "description_full": "Fab Type V2 (fixture)",
+            "identifier": "org.example.fabtype",
+            "type": "fab",
+            "author": {
+                "name": "Fixture Author",
+                "contact": {
+                    "web": "https://example.org"
+                }
+            },
+            "license": "MIT",
+            "resources": {
+                "homepage": "https://github.com/example/fabtype"
+            },
+            "versions": [
+                {
+                    "version": "1.0",
+                    "status": "stable",
+                    "kicad_version": "10.0",
+                    "download_url": "https://github.com/example/x/releases/download/v1.0/x.zip",
+                    "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                    "download_size": 1000,
+                    "install_size": 2000,
+                    "runtime": "ipc"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "name": "A Library",
+            "description": "A Library (fixture)",
+            "description_full": "A Library (fixture)",
+            "identifier": "org.example.library",
+            "type": "library",
+            "author": {
+                "name": "Fixture Author",
+                "contact": {
+                    "web": "https://example.org"
+                }
+            },
+            "license": "MIT",
+            "resources": {
+                "homepage": "https://github.com/example/library"
+            },
+            "versions": [
+                {
+                    "version": "1.0",
+                    "status": "stable",
+                    "kicad_version": "6.0",
+                    "download_url": "https://github.com/example/x/releases/download/v1.0/x.zip",
+                    "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                    "download_size": 1000,
+                    "install_size": 2000
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "name": "A Theme",
+            "description": "A Theme (fixture)",
+            "description_full": "A Theme (fixture)",
+            "identifier": "org.example.theme",
+            "type": "colortheme",
+            "author": {
+                "name": "Fixture Author",
+                "contact": {
+                    "web": "https://example.org"
+                }
+            },
+            "license": "MIT",
+            "resources": {
+                "homepage": "https://github.com/example/theme"
+            },
+            "versions": [
+                {
+                    "version": "1.0",
+                    "status": "stable",
+                    "kicad_version": "6.0",
+                    "download_url": "https://github.com/example/x/releases/download/v1.0/x.zip",
+                    "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                    "download_size": 1000,
+                    "install_size": 2000
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "name": "Bad Range",
+            "description": "Bad Range (fixture)",
+            "description_full": "Bad Range (fixture)",
+            "identifier": "org.example.badrange",
+            "type": "plugin",
+            "author": {
+                "name": "Fixture Author",
+                "contact": {
+                    "web": "https://example.org"
+                }
+            },
+            "license": "MIT",
+            "resources": {
+                "homepage": "https://github.com/example/badrange"
+            },
+            "versions": [
+                {
+                    "version": "1.0",
+                    "status": "stable",
+                    "kicad_version": "9.x",
+                    "download_url": "https://github.com/example/x/releases/download/v1.0/x.zip",
+                    "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                    "download_size": 1000,
+                    "install_size": 2000,
+                    "runtime": "ipc"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "name": "Duplicate Of IPC Plain",
+            "description": "Duplicate Of IPC Plain (fixture)",
+            "description_full": "Duplicate Of IPC Plain (fixture)",
+            "identifier": "org.example.ipc-plain",
+            "type": "plugin",
+            "author": {
+                "name": "Fixture Author",
+                "contact": {
+                    "web": "https://example.org"
+                }
+            },
+            "license": "MIT",
+            "resources": {
+                "homepage": "https://github.com/example/ipc-plain"
+            },
+            "versions": [
+                {
+                    "version": "9.9",
+                    "status": "stable",
+                    "kicad_version": "6.0",
+                    "download_url": "https://github.com/example/x/releases/download/v9.9/x.zip",
+                    "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                    "download_size": 1000,
+                    "install_size": 2000
+                }
+            ]
+        },
+        {
+            "name": "No Identifier",
+            "type": "plugin",
+            "versions": []
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "name": "Via Tool",
+            "description": "Via Tool (fixture)",
+            "description_full": "Via Tool (fixture)",
+            "identifier": "org.example.via-a",
+            "type": "plugin",
+            "author": {
+                "name": "Fixture Author",
+                "contact": {
+                    "web": "https://example.org"
+                }
+            },
+            "license": "MIT",
+            "resources": {
+                "homepage": "https://github.com/example/via-a"
+            },
+            "versions": [
+                {
+                    "version": "1.0",
+                    "status": "stable",
+                    "kicad_version": "6.0",
+                    "download_url": "https://github.com/example/x/releases/download/v1.0/x.zip",
+                    "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                    "download_size": 1000,
+                    "install_size": 2000
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "name": "Via Tool",
+            "description": "Via Tool (fixture)",
+            "description_full": "Via Tool (fixture)",
+            "identifier": "org.example.via-b",
+            "type": "plugin",
+            "author": {
+                "name": "Fixture Author",
+                "contact": {
+                    "web": "https://example.org"
+                }
+            },
+            "license": "MIT",
+            "resources": {
+                "homepage": "https://github.com/example/via-b"
+            },
+            "versions": [
+                {
+                    "version": "1.0",
+                    "status": "stable",
+                    "kicad_version": "6.0",
+                    "download_url": "https://github.com/example/x/releases/download/v1.0/x.zip",
+                    "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                    "download_size": 1000,
+                    "install_size": 2000,
+                    "runtime": "ipc"
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "name": "Case Upper",
+            "description": "Case Upper (fixture)",
+            "description_full": "Case Upper (fixture)",
+            "identifier": "org.example.Case",
+            "type": "plugin",
+            "author": {
+                "name": "Fixture Author",
+                "contact": {
+                    "web": "https://example.org"
+                }
+            },
+            "license": "MIT",
+            "resources": {
+                "homepage": "https://github.com/example/Case"
+            },
+            "versions": [
+                {
+                    "version": "1.0",
+                    "status": "stable",
+                    "kicad_version": "6.0",
+                    "download_url": "https://github.com/example/x/releases/download/v1.0/x.zip",
+                    "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                    "download_size": 1000,
+                    "install_size": 2000
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "name": "Case Lower",
+            "description": "Case Lower (fixture)",
+            "description_full": "Case Lower (fixture)",
+            "identifier": "org.example.case",
+            "type": "plugin",
+            "author": {
+                "name": "Fixture Author",
+                "contact": {
+                    "web": "https://example.org"
+                }
+            },
+            "license": "MIT",
+            "resources": {
+                "homepage": "https://github.com/example/case"
+            },
+            "versions": [
+                {
+                    "version": "1.0",
+                    "status": "stable",
+                    "kicad_version": "6.0",
+                    "download_url": "https://github.com/example/x/releases/download/v1.0/x.zip",
+                    "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                    "download_size": 1000,
+                    "install_size": 2000
+                }
+            ]
+        },
+        {
+            "$schema": "https://go.kicad.org/pcm/schemas/v1",
+            "name": "Under Score",
+            "description": "Under Score (fixture)",
+            "description_full": "Under Score (fixture)",
+            "identifier": "org_example.under_score",
+            "type": "plugin",
+            "author": {
+                "name": "Fixture Author",
+                "contact": {
+                    "web": "https://example.org"
+                }
+            },
+            "license": "MIT",
+            "resources": {
+                "homepage": "https://example.org/tool"
+            },
+            "versions": [
+                {
+                    "version": "1.0",
+                    "status": "stable",
+                    "kicad_version": "6.0",
+                    "download_url": "https://github.com/example/x/releases/download/v1.0/x.zip",
+                    "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                    "download_size": 1000,
+                    "install_size": 2000
+                }
+            ]
+        }
+    ]
+}

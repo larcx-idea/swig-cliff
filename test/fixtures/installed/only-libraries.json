@@ -1,0 +1,76 @@
+{
+    "packages": [
+        {
+            "current_version": "1.0",
+            "install_timestamp": 1750000000,
+            "package": {
+                "$schema": "https://go.kicad.org/pcm/schemas/v1",
+                "name": "A Library",
+                "description": "A Library (fixture)",
+                "description_full": "A Library (fixture)",
+                "identifier": "org.example.library",
+                "type": "library",
+                "author": {
+                    "name": "Fixture Author",
+                    "contact": {
+                        "web": "https://example.org"
+                    }
+                },
+                "license": "MIT",
+                "resources": {
+                    "homepage": "https://github.com/example/library"
+                },
+                "versions": [
+                    {
+                        "version": "1.0",
+                        "status": "stable",
+                        "kicad_version": "6.0",
+                        "download_url": "https://github.com/example/x/releases/download/v1.0/x.zip",
+                        "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                        "download_size": 1000,
+                        "install_size": 2000
+                    }
+                ]
+            },
+            "pinned": false,
+            "repository_id": "46f88614eade3439",
+            "repository_name": "KiCad official repository"
+        },
+        {
+            "current_version": "1.0",
+            "install_timestamp": 1750000000,
+            "package": {
+                "$schema": "https://go.kicad.org/pcm/schemas/v1",
+                "name": "A Theme",
+                "description": "A Theme (fixture)",
+                "description_full": "A Theme (fixture)",
+                "identifier": "org.example.theme",
+                "type": "colortheme",
+                "author": {
+                    "name": "Fixture Author",
+                    "contact": {
+                        "web": "https://example.org"
+                    }
+                },
+                "license": "MIT",
+                "resources": {
+                    "homepage": "https://github.com/example/theme"
+                },
+                "versions": [
+                    {
+                        "version": "1.0",
+                        "status": "stable",
+                        "kicad_version": "6.0",
+                        "download_url": "https://github.com/example/x/releases/download/v1.0/x.zip",
+                        "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                        "download_size": 1000,
+                        "install_size": 2000
+                    }
+                ]
+            },
+            "pinned": false,
+            "repository_id": "46f88614eade3439",
+            "repository_name": "KiCad official repository"
+        }
+    ]
+}

@@ -1,0 +1,157 @@
+{
+    "packages": [
+        {
+            "current_version": "0.3.0",
+            "install_timestamp": 1,
+            "package": {
+                "name": "Local Thing",
+                "identifier": "com.example.local-thing",
+                "type": "plugin",
+                "author": {
+                    "name": "x"
+                },
+                "license": "MIT",
+                "resources": {},
+                "description": "",
+                "description_full": "",
+                "versions": [
+                    {
+                        "version": "0.3.0",
+                        "status": "stable",
+                        "kicad_version": "8.0"
+                    }
+                ]
+            },
+            "pinned": false,
+            "repository_id": "",
+            "repository_name": "Local file"
+        },
+        {
+            "current_version": "1.0",
+            "install_timestamp": 2,
+            "package": {
+                "name": "Local IPC",
+                "identifier": "com.example.local-ipc",
+                "type": "plugin",
+                "author": {
+                    "name": "x"
+                },
+                "license": "MIT",
+                "resources": {},
+                "description": "",
+                "description_full": "",
+                "versions": [
+                    {
+                        "version": "1.0",
+                        "status": "stable",
+                        "kicad_version": "9.0",
+                        "runtime": "ipc"
+                    }
+                ]
+            },
+            "pinned": false,
+            "repository_id": "",
+            "repository_name": "Local file"
+        },
+        {
+            "current_version": "0.0",
+            "install_timestamp": 3,
+            "package": {
+                "name": "com_example_handcopied",
+                "identifier": "com.example.handcopied",
+                "type": "plugin",
+                "author": {
+                    "name": "",
+                    "contact": {}
+                },
+                "license": "",
+                "resources": {},
+                "description": "",
+                "description_full": "",
+                "versions": [
+                    {
+                        "version": "0.0",
+                        "status": "stable",
+                        "kicad_version": "10.0"
+                    }
+                ]
+            },
+            "pinned": false,
+            "repository_id": "",
+            "repository_name": "<unknown>"
+        },
+        {
+            "current_version": "1.0",
+            "install_timestamp": 4,
+            "package": {
+                "name": "Local Thing",
+                "identifier": "com.example.weird",
+                "type": "invalid",
+                "author": {
+                    "name": "x"
+                },
+                "license": "MIT",
+                "resources": {},
+                "description": "",
+                "description_full": "",
+                "versions": [
+                    {
+                        "version": "0.3.0",
+                        "status": "stable",
+                        "kicad_version": "8.0"
+                    }
+                ]
+            },
+            "pinned": false,
+            "repository_id": "",
+            "repository_name": "Local file"
+        },
+        {
+            "current_version": "1.0",
+            "install_timestamp": 5,
+            "package": {
+                "name": "nameless"
+            },
+            "pinned": false,
+            "repository_id": "",
+            "repository_name": "Local file"
+        },
+        {
+            "current_version": "1.2",
+            "install_timestamp": 1750000000,
+            "package": {
+                "$schema": "https://go.kicad.org/pcm/schemas/v1",
+                "name": "Absent Runtime",
+                "description": "Absent Runtime (fixture)",
+                "description_full": "Absent Runtime (fixture)",
+                "identifier": "org.example.absent",
+                "type": "plugin",
+                "author": {
+                    "name": "Fixture Author",
+                    "contact": {
+                        "web": "https://example.org"
+                    }
+                },
+                "license": "MIT",
+                "resources": {
+                    "homepage": "https://github.com/example/absent"
+                },
+                "versions": [
+                    {
+                        "version": "1.2",
+                        "status": "stable",
+                        "kicad_version": "6.0",
+                        "download_url": "https://github.com/example/x/releases/download/v1.2/x.zip",
+                        "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                        "download_size": 1000,
+                        "install_size": 2000,
+                        "kicad_version_max": "10"
+                    }
+                ]
+            },
+            "pinned": false,
+            "repository_id": "46f88614eade3439",
+            "repository_name": "KiCad official repository"
+        }
+    ]
+}

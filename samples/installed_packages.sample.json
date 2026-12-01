@@ -1,0 +1,655 @@
+{
+    "packages": [
+        {
+            "current_version": "1.6.0",
+            "install_timestamp": 1760000000,
+            "package": {
+                "name": "KiKit",
+                "identifier": "com.github.yaqwsx.kikit",
+                "type": "plugin",
+                "author": {
+                    "name": "Jan Mr\u00e1zek"
+                },
+                "license": "MIT",
+                "resources": {
+                    "homepage": "https://github.com/yaqwsx/KiKit"
+                },
+                "versions": [
+                    {
+                        "download_size": 9533,
+                        "download_url": "https://github.com/yaqwsx/KiKit/releases/download/v1.6.0/pcm-kikit.zip",
+                        "install_size": 10579,
+                        "kicad_version": "7.0",
+                        "status": "stable",
+                        "version": "1.6.0"
+                    }
+                ],
+                "description": "(description omitted in this sample)",
+                "description_full": "(description omitted in this sample)"
+            },
+            "pinned": false,
+            "repository_id": "46f88614eade3439",
+            "repository_name": "KiCad official repository"
+        },
+        {
+            "current_version": "2.12.0",
+            "install_timestamp": 1760086400,
+            "package": {
+                "name": "Interactive Html Bom",
+                "identifier": "org.openscopeproject.InteractiveHtmlBom",
+                "type": "plugin",
+                "author": {
+                    "name": "qu1ck"
+                },
+                "license": "MIT",
+                "resources": {
+                    "Demos": "https://openscopeproject.org/InteractiveHtmlBomDemo/",
+                    "Forum": "https://forum.kicad.info/t/interactive-html-bom-plugin-for-kicad-5-0/11713",
+                    "Github": "https://github.com/openscopeproject/InteractiveHtmlBom",
+                    "Wiki": "https://github.com/openscopeproject/InteractiveHtmlBom/wiki"
+                },
+                "versions": [
+                    {
+                        "download_size": 150771,
+                        "download_url": "https://github.com/openscopeproject/InteractiveHtmlBom/releases/download/v2.12.0/InteractiveHtmlBom_v2.12.0_pcm.zip",
+                        "install_size": 734659,
+                        "kicad_version": "6.0",
+                        "kicad_version_max": "10",
+                        "platforms": [
+                            "linux",
+                            "macos",
+                            "windows"
+                        ],
+                        "status": "stable",
+                        "version": "2.12.0"
+                    }
+                ],
+                "description": "(description omitted in this sample)",
+                "description_full": "(description omitted in this sample)"
+            },
+            "pinned": false,
+            "repository_id": "46f88614eade3439",
+            "repository_name": "KiCad official repository"
+        },
+        {
+            "current_version": "2.4.1",
+            "install_timestamp": 1760172800,
+            "package": {
+                "name": "Freerouting",
+                "identifier": "app.freerouting.kicad-plugin",
+                "type": "plugin",
+                "author": {
+                    "name": "Andras Fuchs"
+                },
+                "license": "GPL-3.0",
+                "resources": {
+                    "Github": "https://github.com/freerouting/freerouting/tree/master/integrations/KiCad"
+                },
+                "versions": [
+                    {
+                        "download_size": 61237379,
+                        "download_url": "https://github.com/freerouting/freerouting/raw/master/integrations/KiCad/kicad-freerouting-2.6.0.zip",
+                        "install_size": 66528743,
+                        "kicad_version": "6.0",
+                        "runtime": "ipc",
+                        "status": "stable",
+                        "version": "2.6.0"
+                    },
+                    {
+                        "download_size": 59781209,
+                        "download_url": "https://github.com/freerouting/freerouting/raw/master/integrations/KiCad/kicad-freerouting-2.5.0.zip",
+                        "install_size": 64897466,
+                        "kicad_version": "6.0",
+                        "runtime": "ipc",
+                        "status": "stable",
+                        "version": "2.5.0"
+                    },
+                    {
+                        "download_size": 59255829,
+                        "download_url": "https://github.com/freerouting/freerouting/raw/master/integrations/KiCad/kicad-freerouting-2.4.1.zip",
+                        "install_size": 64222778,
+                        "kicad_version": "6.0",
+                        "status": "stable",
+                        "version": "2.4.1"
+                    },
+                    {
+                        "download_size": 58426168,
+                        "download_url": "https://github.com/freerouting/freerouting/raw/master/integrations/KiCad/kicad-freerouting-2.3.0.zip",
+                        "install_size": 63247288,
+                        "kicad_version": "6.0",
+                        "status": "stable",
+                        "version": "2.3.0"
+                    },
+                    {
+                        "download_size": 53422860,
+                        "download_url": "https://github.com/freerouting/freerouting/raw/master/integrations/KiCad/kicad-freerouting-2.2.4.zip",
+                        "install_size": 57816968,
+                        "kicad_version": "6.0",
+                        "status": "stable",
+                        "version": "2.2.4"
+                    },
+                    {
+                        "download_size": 53223841,
+                        "download_url": "https://github.com/freerouting/freerouting/raw/master/integrations/KiCad/kicad-freerouting-2.2.0.zip",
+                        "install_size": 57616039,
+                        "kicad_version": "6.0",
+                        "status": "stable",
+                        "version": "2.2.0"
+                    },
+                    {
+                        "download_size": 61403478,
+                        "download_url": "https://github.com/freerouting/freerouting/raw/master/integrations/KiCad/kicad-freerouting-2.1.0.zip",
+                        "install_size": 67021614,
+                        "kicad_version": "6.0",
+                        "status": "stable",
+                        "version": "2.1.0"
+                    },
+                    {
+                        "download_size": 60891211,
+                        "download_url": "https://github.com/freerouting/freerouting/raw/master/integrations/KiCad/kicad-freerouting-2.0.1.zip",
+                        "install_size": 66445534,
+                        "kicad_version": "6.0",
+                        "status": "stable",
+                        "version": "2.0.1"
+                    },
+                    {
+                        "download_size": 60840861,
+                        "download_url": "https://github.com/freerouting/freerouting/raw/master/integrations/KiCad/kicad-freerouting-2.0.0.zip",
+                        "install_size": 66388137,
+                        "kicad_version": "6.0",
+                        "status": "stable",
+                        "version": "2.0.0"
+                    },
+                    {
+                        "download_size": 4568228,
+                        "download_url": "https://github.com/freerouting/freerouting/raw/master/integrations/KiCad/kicad-freerouting-1.9.0.zip",
+                        "install_size": 5086728,
+                        "kicad_version": "6.0",
+                        "status": "stable",
+                        "version": "1.9.0"
+                    },
+                    {
+                        "download_size": 4309439,
+                        "download_url": "https://github.com/freerouting/freerouting/raw/master/integrations/KiCad/kicad-freerouting-1.8.0.zip",
+                        "install_size": 4808684,
+                        "kicad_version": "6.0",
+                        "status": "stable",
+                        "version": "1.8.0"
+                    },
+                    {
+                        "download_size": 4304221,
+                        "download_url": "https://github.com/freerouting/freerouting/raw/master/integrations/KiCad/kicad-freerouting-1.7.1.zip",
+                        "install_size": 4797518,
+                        "kicad_version": "6.0",
+                        "status": "stable",
+                        "version": "1.7.1"
+                    },
+                    {
+                        "download_size": 4304240,
+                        "download_url": "https://github.com/freerouting/freerouting/raw/master/integrations/KiCad/kicad-freerouting-1.7.0.zip",
+                        "install_size": 4797408,
+                        "kicad_version": "6.0",
+                        "status": "stable",
+                        "version": "1.7.0"
+                    },
+                    {
+                        "download_size": 4303331,
+                        "download_url": "https://github.com/freerouting/freerouting/raw/master/integrations/KiCad/kicad-freerouting-1.6.6.zip",
+                        "install_size": 4796646,
+                        "kicad_version": "6.0",
+                        "status": "stable",
+                        "version": "1.6.6"
+                    },
+                    {
+                        "download_size": 4301604,
+                        "download_url": "https://github.com/freerouting/freerouting/raw/master/integrations/KiCad/kicad-freerouting-1.6.5.zip",
+                        "install_size": 4793969,
+                        "kicad_version": "6.0",
+                        "status": "stable",
+                        "version": "1.6.5"
+                    },
+                    {
+                        "download_size": 4095649,
+                        "download_url": "https://github.com/freerouting/freerouting/raw/master/integrations/KiCad/kicad-freerouting-1.6.2.zip",
+                        "install_size": 4526306,
+                        "kicad_version": "6.0",
+                        "status": "stable",
+                        "version": "1.6.2"
+                    }
+                ],
+                "description": "(description omitted in this sample)",
+                "description_full": "(description omitted in this sample)"
+            },
+            "pinned": false,
+            "repository_id": "46f88614eade3439",
+            "repository_name": "KiCad official repository"
+        },
+        {
+            "current_version": "4.0.0",
+            "install_timestamp": 1760259200,
+            "package": {
+                "name": "Via Stitching",
+                "identifier": "com.github.jOaSbA.via-stitching",
+                "type": "plugin",
+                "author": {
+                    "name": "jOaSbA"
+                },
+                "license": "GPL-3.0",
+                "resources": {
+                    "Bug Tracker": "https://github.com/jOaSbA/via-stitching/issues",
+                    "Homepage": "https://github.com/jOaSbA/via-stitching"
+                },
+                "versions": [
+                    {
+                        "download_size": 69129,
+                        "download_url": "https://github.com/jOaSbA/via-stitching/releases/download/v4.0.0/via-stitching-4.0.0.zip",
+                        "install_size": 169880,
+                        "kicad_version": "10.0",
+                        "runtime": "ipc",
+                        "status": "stable",
+                        "version": "4.0.0"
+                    },
+                    {
+                        "download_size": 62305,
+                        "download_url": "https://github.com/jOaSbA/via-stitching/releases/download/v3.0.3/via-stitching-3.0.3.zip",
+                        "install_size": 151153,
+                        "kicad_version": "10.0",
+                        "runtime": "ipc",
+                        "status": "stable",
+                        "version": "3.0.3"
+                    },
+                    {
+                        "download_size": 57099,
+                        "download_url": "https://github.com/jOaSbA/via-stitching/releases/download/v3.0.2/via-stitching-3.0.2.zip",
+                        "install_size": 139022,
+                        "kicad_version": "10.0",
+                        "runtime": "ipc",
+                        "status": "stable",
+                        "version": "3.0.2"
+                    },
+                    {
+                        "download_size": 56603,
+                        "download_url": "https://github.com/jOaSbA/via-stitching/releases/download/v3.0.1/via-stitching-3.0.1.zip",
+                        "install_size": 137610,
+                        "kicad_version": "10.0",
+                        "runtime": "ipc",
+                        "status": "stable",
+                        "version": "3.0.1"
+                    },
+                    {
+                        "download_size": 56162,
+                        "download_url": "https://github.com/jOaSbA/via-stitching/releases/download/v3.0.0/via-stitching-3.0.0.zip",
+                        "install_size": 136694,
+                        "kicad_version": "10.0",
+                        "runtime": "ipc",
+                        "status": "stable",
+                        "version": "3.0.0"
+                    },
+                    {
+                        "download_size": 39564,
+                        "download_url": "https://github.com/jOaSbA/via-stitching/releases/download/v2.1.0/via-stitching-2.1.0.zip",
+                        "install_size": 93641,
+                        "kicad_version": "10.0",
+                        "runtime": "ipc",
+                        "status": "stable",
+                        "version": "2.1.0"
+                    },
+                    {
+                        "download_size": 37845,
+                        "download_url": "https://github.com/jOaSbA/via-stitching/releases/download/v2.0.0/via-stitching-2.0.0.zip",
+                        "install_size": 85850,
+                        "kicad_version": "10.0",
+                        "runtime": "ipc",
+                        "status": "stable",
+                        "version": "2.0.0"
+                    },
+                    {
+                        "download_size": 57542,
+                        "download_url": "https://github.com/jOaSbA/via-stitching/releases/download/v4.0.0/via-stitching-swig-1.3.0.zip",
+                        "install_size": 144521,
+                        "kicad_version": "6.0",
+                        "kicad_version_max": "9.0",
+                        "runtime": "swig",
+                        "status": "stable",
+                        "version": "1.3.0"
+                    },
+                    {
+                        "download_size": 50614,
+                        "download_url": "https://github.com/jOaSbA/via-stitching/releases/download/v3.0.3/via-stitching-swig-1.2.2.zip",
+                        "install_size": 125395,
+                        "kicad_version": "6.0",
+                        "kicad_version_max": "9.0",
+                        "runtime": "swig",
+                        "status": "stable",
+                        "version": "1.2.2"
+                    },
+                    {
+                        "download_size": 45270,
+                        "download_url": "https://github.com/jOaSbA/via-stitching/releases/download/v3.0.2/via-stitching-swig-1.2.1.zip",
+                        "install_size": 112884,
+                        "kicad_version": "6.0",
+                        "kicad_version_max": "9.0",
+                        "runtime": "swig",
+                        "status": "stable",
+                        "version": "1.2.1"
+                    },
+                    {
+                        "download_size": 44608,
+                        "download_url": "https://github.com/jOaSbA/via-stitching/releases/download/v3.0.1/via-stitching-swig-1.2.0.zip",
+                        "install_size": 110924,
+                        "kicad_version": "6.0",
+                        "kicad_version_max": "9.0",
+                        "runtime": "swig",
+                        "status": "stable",
+                        "version": "1.2.0"
+                    },
+                    {
+                        "download_size": 28773,
+                        "download_url": "https://github.com/jOaSbA/via-stitching/releases/download/v1.1.0/via-stitching-1.1.0.zip",
+                        "install_size": 55323,
+                        "kicad_version": "10.0",
+                        "runtime": "ipc",
+                        "status": "stable",
+                        "version": "1.1.0"
+                    },
+                    {
+                        "download_size": 24088,
+                        "download_url": "https://github.com/jOaSbA/via-stitching/releases/download/v1.0.2/via-stitching-1.0.2.zip",
+                        "install_size": 39803,
+                        "kicad_version": "10.0",
+                        "runtime": "ipc",
+                        "status": "stable",
+                        "version": "1.0.2"
+                    },
+                    {
+                        "download_size": 23710,
+                        "download_url": "https://github.com/jOaSbA/via-stitching/releases/download/v1.0.1/via-stitching-1.0.1.zip",
+                        "install_size": 39158,
+                        "kicad_version": "10.0",
+                        "runtime": "ipc",
+                        "status": "stable",
+                        "version": "1.0.1"
+                    },
+                    {
+                        "download_size": 21870,
+                        "download_url": "https://github.com/jOaSbA/via-stitching/releases/download/v1.0.0/via-stitching-1.0.0.zip",
+                        "install_size": 33877,
+                        "kicad_version": "10.0",
+                        "runtime": "ipc",
+                        "status": "stable",
+                        "version": "1.0.0"
+                    }
+                ],
+                "description": "(description omitted in this sample)",
+                "description_full": "(description omitted in this sample)"
+            },
+            "pinned": false,
+            "repository_id": "46f88614eade3439",
+            "repository_name": "KiCad official repository"
+        },
+        {
+            "current_version": "5.3.0",
+            "install_timestamp": 1760345600,
+            "package": {
+                "name": "Fabrication Toolkit",
+                "identifier": "com.github.bennymeg.JLC-Plugin-for-KiCad",
+                "type": "plugin",
+                "author": {
+                    "name": "Benny Megidish"
+                },
+                "license": "Apache-2.0",
+                "resources": {
+                    "Sponsor": "https://github.com/sponsors/bennymeg",
+                    "homepage": "https://github.com/bennymeg/JLC-Plugin-for-KiCad"
+                },
+                "versions": [
+                    {
+                        "download_size": 21723,
+                        "download_url": "https://github.com/bennymeg/Fabrication-Toolkit/releases/download/v5.3.0/Fabrication-Toolkit-5.3.0.zip",
+                        "install_size": 59132,
+                        "kicad_version": "6.00",
+                        "status": "stable",
+                        "version": "5.3.0"
+                    },
+                    {
+                        "download_size": 17732,
+                        "download_url": "https://github.com/bennymeg/JLC-Plugin-for-KiCad/releases/download/4.5.0/JLC-Plugin-for-KiCad-4.5.0.zip",
+                        "install_size": 44106,
+                        "kicad_version": "6.00",
+                        "status": "stable",
+                        "version": "4.5.0"
+                    }
+                ],
+                "description": "(description omitted in this sample)",
+                "description_full": "(description omitted in this sample)"
+            },
+            "pinned": false,
+            "repository_id": "46f88614eade3439",
+            "repository_name": "KiCad official repository"
+        },
+        {
+            "current_version": "5.0.1",
+            "install_timestamp": 1760432000,
+            "package": {
+                "name": "Replicate Layout",
+                "identifier": "com.github.MitjaNemec.ReplicateLayout",
+                "type": "plugin",
+                "author": {
+                    "name": "Mitja Nemec"
+                },
+                "license": "GPL-2.0",
+                "resources": {
+                    "homepage": "https://github.com/MitjaNemec/ReplicateLayout"
+                },
+                "versions": [
+                    {
+                        "download_size": 37250,
+                        "download_url": "https://github.com/MitjaNemec/ReplicateLayout/releases/download/5.0.1/ReplicateLayout-5.0.1-pcm.zip",
+                        "install_size": 141533,
+                        "kicad_version": "10.0",
+                        "kicad_version_max": "10.1",
+                        "platforms": [
+                            "linux",
+                            "macos",
+                            "windows"
+                        ],
+                        "status": "stable",
+                        "version": "5.0.1"
+                    },
+                    {
+                        "download_size": 35484,
+                        "download_url": "https://github.com/MitjaNemec/ReplicateLayout/releases/download/4.0.3/ReplicateLayout-4.0.3-pcm.zip",
+                        "install_size": 134619,
+                        "kicad_version": "9.0",
+                        "kicad_version_max": "9.1",
+                        "platforms": [
+                            "linux",
+                            "macos",
+                            "windows"
+                        ],
+                        "status": "stable",
+                        "version": "4.0.3"
+                    },
+                    {
+                        "download_size": 34374,
+                        "download_url": "https://github.com/MitjaNemec/ReplicateLayout/releases/download/3.0.3/ReplicateLayout-3.0.3-pcm.zip",
+                        "install_size": 131087,
+                        "kicad_version": "7.99",
+                        "kicad_version_max": "8.1",
+                        "platforms": [
+                            "linux",
+                            "macos",
+                            "windows"
+                        ],
+                        "status": "stable",
+                        "version": "3.0.3"
+                    },
+                    {
+                        "download_size": 34105,
+                        "download_url": "https://github.com/MitjaNemec/ReplicateLayout/releases/download/2.1.3/ReplicateLayout-2.1.3-pcm.zip",
+                        "install_size": 129993,
+                        "kicad_version": "6.99",
+                        "kicad_version_max": "7.1",
+                        "platforms": [
+                            "linux",
+                            "macos",
+                            "windows"
+                        ],
+                        "status": "stable",
+                        "version": "2.1.3"
+                    },
+                    {
+                        "download_size": 32596,
+                        "download_url": "https://github.com/MitjaNemec/ReplicateLayout/releases/download/1.3.5/ReplicateLayout-1.3.5-pcm.zip",
+                        "install_size": 119801,
+                        "kicad_version": "6.0",
+                        "kicad_version_max": "6.1",
+                        "platforms": [
+                            "linux",
+                            "macos",
+                            "windows"
+                        ],
+                        "status": "stable",
+                        "version": "1.3.5"
+                    }
+                ],
+                "description": "(description omitted in this sample)",
+                "description_full": "(description omitted in this sample)"
+            },
+            "pinned": true,
+            "repository_id": "46f88614eade3439",
+            "repository_name": "KiCad official repository"
+        },
+        {
+            "current_version": "2.4",
+            "install_timestamp": 1760518400,
+            "package": {
+                "name": "Keyswitch Kicad Library",
+                "identifier": "com.github.perigoso.keyswitch-kicad-library",
+                "type": "library",
+                "author": {
+                    "name": "Rafael Silva (perigoso)"
+                },
+                "license": "CC-BY-SA-4.0",
+                "resources": {
+                    "Github": "https://github.com/perigoso/keyswitch-kicad-library"
+                },
+                "versions": [
+                    {
+                        "download_size": 7808392,
+                        "download_url": "https://github.com/kiswitch/keyswitch-kicad-library/releases/download/v2.4/keyswitch-kicad-library.zip",
+                        "install_size": 37552156,
+                        "kicad_version": "5.1",
+                        "status": "stable",
+                        "version": "2.4"
+                    },
+                    {
+                        "download_size": 7922892,
+                        "download_url": "https://github.com/kiswitch/keyswitch-kicad-library/releases/download/v2.3/keyswitch-kicad-library.zip",
+                        "install_size": 38217581,
+                        "kicad_version": "5.1",
+                        "status": "stable",
+                        "version": "2.3"
+                    },
+                    {
+                        "download_size": 7539262,
+                        "download_url": "https://github.com/kiswitch/keyswitch-kicad-library/releases/download/v2.2/keyswitch-kicad-library.zip",
+                        "install_size": 36095418,
+                        "kicad_version": "5.1",
+                        "status": "stable",
+                        "version": "2.2"
+                    }
+                ],
+                "description": "(description omitted in this sample)",
+                "description_full": "(description omitted in this sample)"
+            },
+            "pinned": false,
+            "repository_id": "46f88614eade3439",
+            "repository_name": "KiCad official repository"
+        },
+        {
+            "current_version": "1.2",
+            "install_timestamp": 1760604800,
+            "package": {
+                "name": "Solarized Light Theme",
+                "identifier": "com.github.pointhi.kicad-color-schemes.solarized-light",
+                "type": "colortheme",
+                "author": {
+                    "name": "Thomas Pointhuber"
+                },
+                "license": "CC0-1.0",
+                "resources": {
+                    "Github": "https://github.com/pointhi/kicad-color-schemes"
+                },
+                "versions": [
+                    {
+                        "download_size": 4390,
+                        "download_url": "https://github.com/pointhi/kicad-color-schemes/releases/download/2021-12-05/com.github.pointhi.kicad-color-schemes.solarized-light_v1.2_pcm.zip",
+                        "install_size": 5679,
+                        "kicad_version": "5.99",
+                        "status": "stable",
+                        "version": "1.2"
+                    }
+                ],
+                "description": "(description omitted in this sample)",
+                "description_full": "(description omitted in this sample)"
+            },
+            "pinned": false,
+            "repository_id": "46f88614eade3439",
+            "repository_name": "KiCad official repository"
+        },
+        {
+            "current_version": "0.3.0",
+            "install_timestamp": 1760691200,
+            "package": {
+                "name": "My Local Helper",
+                "identifier": "com.example.my-local-helper",
+                "type": "plugin",
+                "author": {
+                    "name": "Example"
+                },
+                "license": "MIT",
+                "resources": {},
+                "description": "A plugin installed from a zip file",
+                "description_full": "A plugin installed from a zip file",
+                "versions": [
+                    {
+                        "version": "0.3.0",
+                        "status": "stable",
+                        "kicad_version": "8.0"
+                    }
+                ]
+            },
+            "pinned": false,
+            "repository_id": "",
+            "repository_name": "Local file"
+        },
+        {
+            "current_version": "0.0",
+            "install_timestamp": 1760777600,
+            "package": {
+                "name": "com_example_handcopied",
+                "identifier": "com.example.handcopied",
+                "type": "invalid",
+                "author": {
+                    "name": "",
+                    "contact": {}
+                },
+                "license": "",
+                "resources": {},
+                "description": "",
+                "description_full": "",
+                "versions": [
+                    {
+                        "version": "0.0",
+                        "status": "stable",
+                        "kicad_version": "10.0"
+                    }
+                ]
+            },
+            "pinned": false,
+            "repository_id": "",
+            "repository_name": "<unknown>"
+        }
+    ]
+}

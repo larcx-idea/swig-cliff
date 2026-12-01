@@ -1,0 +1,161 @@
+{
+    "packages": [
+        {
+            "current_version": "1.0",
+            "install_timestamp": 1750000000,
+            "package": {
+                "$schema": "https://go.kicad.org/pcm/schemas/v1",
+                "name": "Fab Type V2",
+                "description": "Fab Type V2 (fixture)",
+                "description_full": "Fab Type V2 (fixture)",
+                "identifier": "org.example.fabtype",
+                "type": "fab",
+                "author": {
+                    "name": "Fixture Author",
+                    "contact": {
+                        "web": "https://example.org"
+                    }
+                },
+                "license": "MIT",
+                "resources": {
+                    "homepage": "https://github.com/example/fabtype"
+                },
+                "versions": [
+                    {
+                        "version": "1.0",
+                        "status": "stable",
+                        "kicad_version": "10.0",
+                        "download_url": "https://github.com/example/x/releases/download/v1.0/x.zip",
+                        "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                        "download_size": 1000,
+                        "install_size": 2000,
+                        "runtime": "ipc"
+                    }
+                ]
+            },
+            "pinned": false,
+            "repository_id": "46f88614eade3439",
+            "repository_name": "KiCad official repository"
+        },
+        {
+            "current_version": "1.0",
+            "install_timestamp": 1750000000,
+            "package": {
+                "$schema": "https://go.kicad.org/pcm/schemas/v1",
+                "name": "Fab Category",
+                "description": "Fab Category (fixture)",
+                "description_full": "Fab Category (fixture)",
+                "identifier": "org.example.fab",
+                "type": "fab",
+                "author": {
+                    "name": "Fixture Author",
+                    "contact": {
+                        "web": "https://example.org"
+                    }
+                },
+                "license": "MIT",
+                "resources": {
+                    "Github": "https://github.com/sponsors/example",
+                    "repository": "https://gitlab.com/example/group/fab-tool"
+                },
+                "versions": [
+                    {
+                        "version": "1.0",
+                        "status": "stable",
+                        "kicad_version": "7.0",
+                        "download_url": "https://github.com/example/x/releases/download/v1.0/x.zip",
+                        "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                        "download_size": 1000,
+                        "install_size": 2000
+                    }
+                ]
+            },
+            "pinned": false,
+            "repository_id": "46f88614eade3439",
+            "repository_name": "KiCad official repository"
+        },
+        {
+            "current_version": "1.0",
+            "install_timestamp": 1750000000,
+            "package": {
+                "$schema": "https://go.kicad.org/pcm/schemas/v1",
+                "name": "Runtime Upper",
+                "description": "Runtime Upper (fixture)",
+                "description_full": "Runtime Upper (fixture)",
+                "identifier": "org.example.runtime-upper",
+                "type": "plugin",
+                "author": {
+                    "name": "Fixture Author",
+                    "contact": {
+                        "web": "https://example.org"
+                    }
+                },
+                "license": "MIT",
+                "resources": {
+                    "homepage": "https://github.com/example/runtime-upper"
+                },
+                "versions": [
+                    {
+                        "version": "1.0",
+                        "status": "stable",
+                        "kicad_version": "9.0",
+                        "download_url": "https://github.com/example/x/releases/download/v1.0/x.zip",
+                        "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                        "download_size": 1000,
+                        "install_size": 2000,
+                        "runtime": "IPC"
+                    }
+                ]
+            },
+            "pinned": false,
+            "repository_id": "46f88614eade3439",
+            "repository_name": "KiCad official repository"
+        },
+        {
+            "current_version": "3.0",
+            "install_timestamp": 1750000000,
+            "package": {
+                "$schema": "https://go.kicad.org/pcm/schemas/v1",
+                "name": "IPC Plain",
+                "description": "IPC Plain (fixture)",
+                "description_full": "IPC Plain (fixture)",
+                "identifier": "org.example.ipc-plain",
+                "type": "plugin",
+                "author": {
+                    "name": "Fixture Author",
+                    "contact": {
+                        "web": "https://example.org"
+                    }
+                },
+                "license": "MIT",
+                "resources": {
+                    "homepage": "https://github.com/example/ipc-plain"
+                },
+                "versions": [
+                    {
+                        "version": "2.0",
+                        "status": "stable",
+                        "kicad_version": "9.0",
+                        "download_url": "https://github.com/example/x/releases/download/v2.0/x.zip",
+                        "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                        "download_size": 1000,
+                        "install_size": 2000,
+                        "runtime": "ipc"
+                    },
+                    {
+                        "version": "1.0",
+                        "status": "stable",
+                        "kicad_version": "6.0",
+                        "download_url": "https://github.com/example/x/releases/download/v1.0/x.zip",
+                        "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                        "download_size": 1000,
+                        "install_size": 2000
+                    }
+                ]
+            },
+            "pinned": false,
+            "repository_id": "46f88614eade3439",
+            "repository_name": "KiCad official repository"
+        }
+    ]
+}

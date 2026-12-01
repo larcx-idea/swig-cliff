@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # Contributors only edit alternatives.yaml; CI validates it and rebuilds the JSON
+      # the page reads, so a PR does not fail just because the JSON was not regenerated.
+      - name: Validate alternatives.yaml and rebuild data/alternatives.json
+        run: node scripts/build-alternatives.mjs
+      - run: npm test
+      - name: Data job runs offline on the fixture index
+        run: node scripts/update-data.mjs --index-file test/fixtures/packages-v1.fixture.json --no-github --out "$RUNNER_TEMP/data-check"

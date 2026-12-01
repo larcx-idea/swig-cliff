@@ -1,0 +1,51 @@
+name: Nightly data
+
+# Fetches the official KiCad PCM index, classifies every plugin for KiCad 11, adds GitHub
+# stars / last push / archived / open issues and PRs whose titles mention IPC, SWIG or KiCad 11, and commits data/ so the history (and
+# the IPC-adoption trend) accrues in git. If anything looks wrong (sha256 mismatch, a
+# sudden collapse in plugin count, failing tests) nothing is committed.
+on:
+  schedule:
+    - cron: "23 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Fetch the index and GitHub data
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/update-data.mjs
+      - name: Rebuild data/alternatives.json
+        run: node scripts/build-alternatives.mjs
+      - run: npm test
+      - name: Commit data
+        run: |
+          if git diff --quiet -- data; then echo "No changes."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git commit -m "data: nightly index snapshot $(date -u +%Y-%m-%d)"
+          # Someone may have pushed to main while this job ran: rebase onto it and retry.
+          for attempt in 1 2 3; do
+            if git push; then exit 0; fi
+            echo "Push failed (attempt $attempt); rebasing onto the latest main."
+            git pull --rebase
+          done
+          echo "Could not push the data commit after 3 attempts."
+          exit 1

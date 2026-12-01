@@ -1,0 +1,668 @@
+[
+ {
+  "date": "2025-01-03",
+  "source": "backfill",
+  "plugins": 57,
+  "ipc": 0,
+  "swig": 57,
+  "check": 0,
+  "index_commit": "cc2d8fa151"
+ },
+ {
+  "date": "2025-01-19",
+  "source": "backfill",
+  "plugins": 57,
+  "ipc": 0,
+  "swig": 57,
+  "check": 0,
+  "index_commit": "9bf516d47b"
+ },
+ {
+  "date": "2025-01-23",
+  "source": "backfill",
+  "plugins": 57,
+  "ipc": 0,
+  "swig": 57,
+  "check": 0,
+  "index_commit": "6e78f956cd"
+ },
+ {
+  "date": "2025-02-13",
+  "source": "backfill",
+  "plugins": 57,
+  "ipc": 0,
+  "swig": 57,
+  "check": 0,
+  "index_commit": "b6c139e803"
+ },
+ {
+  "date": "2025-02-23",
+  "source": "backfill",
+  "plugins": 57,
+  "ipc": 0,
+  "swig": 57,
+  "check": 0,
+  "index_commit": "8cba3e31a2"
+ },
+ {
+  "date": "2025-03-02",
+  "source": "backfill",
+  "plugins": 59,
+  "ipc": 0,
+  "swig": 59,
+  "check": 0,
+  "index_commit": "40eba80632"
+ },
+ {
+  "date": "2025-03-06",
+  "source": "backfill",
+  "plugins": 59,
+  "ipc": 0,
+  "swig": 59,
+  "check": 0,
+  "index_commit": "80267731fb"
+ },
+ {
+  "date": "2025-03-14",
+  "source": "backfill",
+  "plugins": 59,
+  "ipc": 0,
+  "swig": 59,
+  "check": 0,
+  "index_commit": "a7a02aaf2a"
+ },
+ {
+  "date": "2025-03-23",
+  "source": "backfill",
+  "plugins": 59,
+  "ipc": 0,
+  "swig": 59,
+  "check": 0,
+  "index_commit": "189f5ff622"
+ },
+ {
+  "date": "2025-03-26",
+  "source": "backfill",
+  "plugins": 59,
+  "ipc": 0,
+  "swig": 59,
+  "check": 0,
+  "index_commit": "9e18db743f"
+ },
+ {
+  "date": "2025-04-05",
+  "source": "backfill",
+  "plugins": 59,
+  "ipc": 0,
+  "swig": 59,
+  "check": 0,
+  "index_commit": "011f9abf21"
+ },
+ {
+  "date": "2025-04-13",
+  "source": "backfill",
+  "plugins": 60,
+  "ipc": 0,
+  "swig": 60,
+  "check": 0,
+  "index_commit": "9acaabfefc"
+ },
+ {
+  "date": "2025-04-18",
+  "source": "backfill",
+  "plugins": 60,
+  "ipc": 0,
+  "swig": 60,
+  "check": 0,
+  "index_commit": "c1803711cc"
+ },
+ {
+  "date": "2025-05-15",
+  "source": "backfill",
+  "plugins": 60,
+  "ipc": 0,
+  "swig": 60,
+  "check": 0,
+  "index_commit": "87bff1ec22"
+ },
+ {
+  "date": "2025-05-31",
+  "source": "backfill",
+  "plugins": 60,
+  "ipc": 0,
+  "swig": 60,
+  "check": 0,
+  "index_commit": "ea58129490"
+ },
+ {
+  "date": "2025-06-15",
+  "source": "backfill",
+  "plugins": 60,
+  "ipc": 0,
+  "swig": 60,
+  "check": 0,
+  "index_commit": "a3c6abc21a"
+ },
+ {
+  "date": "2025-07-16",
+  "source": "backfill",
+  "plugins": 60,
+  "ipc": 0,
+  "swig": 60,
+  "check": 0,
+  "index_commit": "ac64244243"
+ },
+ {
+  "date": "2025-07-22",
+  "source": "backfill",
+  "plugins": 60,
+  "ipc": 0,
+  "swig": 60,
+  "check": 0,
+  "index_commit": "6456c2c164"
+ },
+ {
+  "date": "2025-08-02",
+  "source": "backfill",
+  "plugins": 60,
+  "ipc": 0,
+  "swig": 60,
+  "check": 0,
+  "index_commit": "786a18bb4f"
+ },
+ {
+  "date": "2025-08-06",
+  "source": "backfill",
+  "plugins": 60,
+  "ipc": 0,
+  "swig": 60,
+  "check": 0,
+  "index_commit": "80b3e49f1a"
+ },
+ {
+  "date": "2025-08-14",
+  "source": "backfill",
+  "plugins": 60,
+  "ipc": 0,
+  "swig": 60,
+  "check": 0,
+  "index_commit": "077289943f"
+ },
+ {
+  "date": "2025-08-27",
+  "source": "backfill",
+  "plugins": 60,
+  "ipc": 0,
+  "swig": 60,
+  "check": 0,
+  "index_commit": "bbfc8b75fe"
+ },
+ {
+  "date": "2025-09-12",
+  "source": "backfill",
+  "plugins": 60,
+  "ipc": 0,
+  "swig": 60,
+  "check": 0,
+  "index_commit": "09259094c7"
+ },
+ {
+  "date": "2025-09-17",
+  "source": "backfill",
+  "plugins": 61,
+  "ipc": 0,
+  "swig": 61,
+  "check": 0,
+  "index_commit": "0be8f98aa8"
+ },
+ {
+  "date": "2025-09-27",
+  "source": "backfill",
+  "plugins": 61,
+  "ipc": 0,
+  "swig": 61,
+  "check": 0,
+  "index_commit": "d64f362e40"
+ },
+ {
+  "date": "2025-10-01",
+  "source": "backfill",
+  "plugins": 61,
+  "ipc": 0,
+  "swig": 61,
+  "check": 0,
+  "index_commit": "4dcbaab8a9"
+ },
+ {
+  "date": "2025-10-06",
+  "source": "backfill",
+  "plugins": 62,
+  "ipc": 0,
+  "swig": 62,
+  "check": 0,
+  "index_commit": "33b1dc5e1d"
+ },
+ {
+  "date": "2025-10-19",
+  "source": "backfill",
+  "plugins": 62,
+  "ipc": 0,
+  "swig": 62,
+  "check": 0,
+  "index_commit": "15d3f2fb8b"
+ },
+ {
+  "date": "2025-10-24",
+  "source": "backfill",
+  "plugins": 63,
+  "ipc": 1,
+  "swig": 62,
+  "check": 0,
+  "index_commit": "d0762d508f"
+ },
+ {
+  "date": "2025-10-31",
+  "source": "backfill",
+  "plugins": 63,
+  "ipc": 1,
+  "swig": 62,
+  "check": 0,
+  "index_commit": "642c998b0e"
+ },
+ {
+  "date": "2025-11-05",
+  "source": "backfill",
+  "plugins": 64,
+  "ipc": 1,
+  "swig": 63,
+  "check": 0,
+  "index_commit": "ce9da24ad2"
+ },
+ {
+  "date": "2025-11-14",
+  "source": "backfill",
+  "plugins": 64,
+  "ipc": 1,
+  "swig": 63,
+  "check": 0,
+  "index_commit": "76d267f881"
+ },
+ {
+  "date": "2025-11-19",
+  "source": "backfill",
+  "plugins": 64,
+  "ipc": 1,
+  "swig": 63,
+  "check": 0,
+  "index_commit": "029b0e68ad"
+ },
+ {
+  "date": "2025-12-04",
+  "source": "backfill",
+  "plugins": 64,
+  "ipc": 1,
+  "swig": 63,
+  "check": 0,
+  "index_commit": "1c8773adec"
+ },
+ {
+  "date": "2025-12-11",
+  "source": "backfill",
+  "plugins": 65,
+  "ipc": 1,
+  "swig": 64,
+  "check": 0,
+  "index_commit": "ea05c6a7d8"
+ },
+ {
+  "date": "2025-12-15",
+  "source": "backfill",
+  "plugins": 65,
+  "ipc": 1,
+  "swig": 64,
+  "check": 0,
+  "index_commit": "665f7af62f"
+ },
+ {
+  "date": "2025-12-23",
+  "source": "backfill",
+  "plugins": 66,
+  "ipc": 1,
+  "swig": 65,
+  "check": 0,
+  "index_commit": "20b44f2ad9"
+ },
+ {
+  "date": "2026-01-23",
+  "source": "backfill",
+  "plugins": 66,
+  "ipc": 1,
+  "swig": 65,
+  "check": 0,
+  "index_commit": "c09cd47e19"
+ },
+ {
+  "date": "2026-02-11",
+  "source": "backfill",
+  "plugins": 66,
+  "ipc": 1,
+  "swig": 65,
+  "check": 0,
+  "index_commit": "4bf9282977"
+ },
+ {
+  "date": "2026-02-18",
+  "source": "backfill",
+  "plugins": 67,
+  "ipc": 1,
+  "swig": 66,
+  "check": 0,
+  "index_commit": "8ee760373a"
+ },
+ {
+  "date": "2026-02-28",
+  "source": "backfill",
+  "plugins": 67,
+  "ipc": 1,
+  "swig": 66,
+  "check": 0,
+  "index_commit": "cf351239e3"
+ },
+ {
+  "date": "2026-03-10",
+  "source": "backfill",
+  "plugins": 67,
+  "ipc": 1,
+  "swig": 66,
+  "check": 0,
+  "index_commit": "e1f96de362"
+ },
+ {
+  "date": "2026-03-22",
+  "source": "backfill",
+  "plugins": 68,
+  "ipc": 1,
+  "swig": 67,
+  "check": 0,
+  "index_commit": "5d0148aefc"
+ },
+ {
+  "date": "2026-03-29",
+  "source": "backfill",
+  "plugins": 68,
+  "ipc": 1,
+  "swig": 67,
+  "check": 0,
+  "index_commit": "629a6ea983"
+ },
+ {
+  "date": "2026-04-04",
+  "source": "backfill",
+  "plugins": 68,
+  "ipc": 1,
+  "swig": 67,
+  "check": 0,
+  "index_commit": "584b1e71d3"
+ },
+ {
+  "date": "2026-04-11",
+  "source": "backfill",
+  "plugins": 68,
+  "ipc": 1,
+  "swig": 67,
+  "check": 0,
+  "index_commit": "25652bf7de"
+ },
+ {
+  "date": "2026-04-14",
+  "source": "backfill",
+  "plugins": 69,
+  "ipc": 2,
+  "swig": 67,
+  "check": 0,
+  "index_commit": "f73b0cfcb1"
+ },
+ {
+  "date": "2026-04-28",
+  "source": "backfill",
+  "plugins": 69,
+  "ipc": 2,
+  "swig": 67,
+  "check": 0,
+  "index_commit": "f277896587"
+ },
+ {
+  "date": "2026-05-31",
+  "source": "backfill",
+  "plugins": 76,
+  "ipc": 4,
+  "swig": 72,
+  "check": 0,
+  "index_commit": "cfa194efd4"
+ },
+ {
+  "date": "2026-06-06",
+  "source": "backfill",
+  "plugins": 77,
+  "ipc": 4,
+  "swig": 73,
+  "check": 0,
+  "index_commit": "83b8c8c828"
+ },
+ {
+  "date": "2026-06-10",
+  "source": "backfill",
+  "plugins": 77,
+  "ipc": 4,
+  "swig": 73,
+  "check": 0,
+  "index_commit": "d7c1a9008a"
+ },
+ {
+  "date": "2026-06-19",
+  "source": "backfill",
+  "plugins": 77,
+  "ipc": 4,
+  "swig": 73,
+  "check": 0,
+  "index_commit": "1fc2a27284"
+ },
+ {
+  "date": "2026-06-23",
+  "source": "backfill",
+  "plugins": 78,
+  "ipc": 5,
+  "swig": 73,
+  "check": 0,
+  "index_commit": "4179b37a2c"
+ },
+ {
+  "date": "2026-07-03",
+  "source": "backfill",
+  "plugins": 81,
+  "ipc": 5,
+  "swig": 76,
+  "check": 0,
+  "index_commit": "1e81942ace"
+ },
+ {
+  "date": "2026-07-11",
+  "source": "backfill",
+  "plugins": 83,
+  "ipc": 7,
+  "swig": 76,
+  "check": 0,
+  "index_commit": "317f7387ae"
+ },
+ {
+  "date": "2026-07-26",
+  "source": "backfill",
+  "plugins": 84,
+  "ipc": 8,
+  "swig": 76,
+  "check": 0,
+  "index_commit": "a7e86c6352"
+ },
+ {
+  "date": "2026-08-01",
+  "source": "backfill",
+  "plugins": 86,
+  "ipc": 9,
+  "swig": 77,
+  "check": 0,
+  "index_commit": "745e908c8f"
+ },
+ {
+  "date": "2026-08-07",
+  "source": "backfill",
+  "plugins": 88,
+  "ipc": 9,
+  "swig": 79,
+  "check": 0,
+  "index_commit": "cc2f676c66"
+ },
+ {
+  "date": "2026-08-16",
+  "source": "backfill",
+  "plugins": 89,
+  "ipc": 10,
+  "swig": 79,
+  "check": 0,
+  "index_commit": "9a79760cb3"
+ },
+ {
+  "date": "2026-08-23",
+  "source": "backfill",
+  "plugins": 90,
+  "ipc": 10,
+  "swig": 80,
+  "check": 0,
+  "index_commit": "f4e40f7fc6"
+ },
+ {
+  "date": "2026-08-30",
+  "source": "backfill",
+  "plugins": 90,
+  "ipc": 10,
+  "swig": 80,
+  "check": 0,
+  "index_commit": "ccd22b0685"
+ },
+ {
+  "date": "2026-09-06",
+  "source": "backfill",
+  "plugins": 90,
+  "ipc": 10,
+  "swig": 80,
+  "check": 0,
+  "index_commit": "3ec41bc1f9"
+ },
+ {
+  "date": "2026-09-13",
+  "source": "backfill",
+  "plugins": 91,
+  "ipc": 11,
+  "swig": 80,
+  "check": 0,
+  "index_commit": "383657d3ad"
+ },
+ {
+  "date": "2026-09-20",
+  "source": "backfill",
+  "plugins": 92,
+  "ipc": 11,
+  "swig": 81,
+  "check": 0,
+  "index_commit": "2cb7aaa5a3"
+ },
+ {
+  "date": "2026-09-26",
+  "source": "backfill",
+  "plugins": 92,
+  "ipc": 11,
+  "swig": 81,
+  "check": 0,
+  "index_commit": "12f33a9d94"
+ },
+ {
+  "date": "2026-09-30",
+  "source": "backfill",
+  "plugins": 92,
+  "ipc": 11,
+  "swig": 81,
+  "check": 0,
+  "index_commit": "070553f26b"
+ },
+ {
+  "date": "2026-10-16",
+  "source": "backfill",
+  "plugins": 95,
+  "ipc": 15,
+  "swig": 79,
+  "check": 1,
+  "index_commit": "7bc2d03175"
+ },
+ {
+  "date": "2026-10-25",
+  "source": "backfill",
+  "plugins": 98,
+  "ipc": 17,
+  "swig": 80,
+  "check": 1,
+  "index_commit": "ce0cde4277"
+ },
+ {
+  "date": "2026-10-27",
+  "source": "backfill",
+  "plugins": 101,
+  "ipc": 19,
+  "swig": 81,
+  "check": 1,
+  "index_commit": "5b7da48420"
+ },
+ {
+  "date": "2026-11-07",
+  "source": "backfill",
+  "plugins": 114,
+  "ipc": 24,
+  "swig": 89,
+  "check": 1,
+  "index_commit": "69161dd4ee"
+ },
+ {
+  "date": "2026-11-11",
+  "source": "backfill",
+  "plugins": 115,
+  "ipc": 24,
+  "swig": 90,
+  "check": 1,
+  "index_commit": "e216f4c45d"
+ },
+ {
+  "date": "2026-11-16",
+  "source": "backfill",
+  "plugins": 115,
+  "ipc": 24,
+  "swig": 90,
+  "check": 1,
+  "index_commit": "22122dc848"
+ },
+ {
+  "date": "2026-11-26",
+  "source": "backfill",
+  "plugins": 116,
+  "ipc": 25,
+  "swig": 90,
+  "check": 1,
+  "index_commit": "8c32086f42"
+ },
+ {
+  "date": "2026-11-29",
+  "source": "nightly",
+  "plugins": 116,
+  "ipc": 25,
+  "swig": 90,
+  "check": 1,
+  "index_updated": "2026-11-26 11:02:05"
+ }
+]

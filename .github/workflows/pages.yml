@@ -1,0 +1,54 @@
+name: Deploy to GitHub Pages
+
+# Serves index.html, css/, js/, data/ and samples/ as a static site. Runs on pushes to
+# main and after each nightly data run (pushes made by the data job do not trigger
+# other workflows, so this listens for that workflow finishing instead).
+on:
+  push:
+    branches: [main]
+  workflow_run:
+    workflows: ["Nightly data"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Rebuild data/alternatives.json from alternatives.yaml
+        run: node scripts/build-alternatives.mjs
+      # Never deploy a page whose tests fail (this workflow does not wait for the CI workflow).
+      - name: Run the tests before deploying
+        run: npm test
+      - name: Assemble the site
+        run: |
+          mkdir _site
+          cp -r index.html css js data samples alternatives.yaml .nojekyll _site/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

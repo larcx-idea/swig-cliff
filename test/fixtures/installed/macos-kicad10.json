@@ -1,0 +1,256 @@
+{
+    "packages": [
+        {
+            "current_version": "2.0",
+            "install_timestamp": 1750000000,
+            "package": {
+                "$schema": "https://go.kicad.org/pcm/schemas/v1",
+                "name": "IPC Plain",
+                "description": "IPC Plain (fixture)",
+                "description_full": "IPC Plain (fixture)",
+                "identifier": "org.example.ipc-plain",
+                "type": "plugin",
+                "author": {
+                    "name": "Fixture Author",
+                    "contact": {
+                        "web": "https://example.org"
+                    }
+                },
+                "license": "MIT",
+                "resources": {
+                    "homepage": "https://github.com/example/ipc-plain"
+                },
+                "versions": [
+                    {
+                        "version": "2.0",
+                        "status": "stable",
+                        "kicad_version": "9.0",
+                        "download_url": "https://github.com/example/x/releases/download/v2.0/x.zip",
+                        "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                        "download_size": 1000,
+                        "install_size": 2000,
+                        "runtime": "ipc"
+                    },
+                    {
+                        "version": "1.0",
+                        "status": "stable",
+                        "kicad_version": "6.0",
+                        "download_url": "https://github.com/example/x/releases/download/v1.0/x.zip",
+                        "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                        "download_size": 1000,
+                        "install_size": 2000
+                    }
+                ]
+            },
+            "pinned": false,
+            "repository_id": "46f88614eade3439",
+            "repository_name": "KiCad official repository"
+        },
+        {
+            "current_version": "3.0",
+            "install_timestamp": 1750000000,
+            "package": {
+                "$schema": "https://go.kicad.org/pcm/schemas/v1",
+                "name": "Newest Swig",
+                "description": "Newest Swig (fixture)",
+                "description_full": "Newest Swig (fixture)",
+                "identifier": "org.example.newest-swig",
+                "type": "plugin",
+                "author": {
+                    "name": "Fixture Author",
+                    "contact": {
+                        "web": "https://example.org"
+                    }
+                },
+                "license": "MIT",
+                "resources": {
+                    "homepage": "https://github.com/example/newest-swig"
+                },
+                "versions": [
+                    {
+                        "version": "3.0",
+                        "status": "stable",
+                        "kicad_version": "9.0",
+                        "download_url": "https://github.com/example/x/releases/download/v3.0/x.zip",
+                        "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                        "download_size": 1000,
+                        "install_size": 2000,
+                        "runtime": "swig"
+                    },
+                    {
+                        "version": "2.0",
+                        "status": "stable",
+                        "kicad_version": "9.0",
+                        "download_url": "https://github.com/example/x/releases/download/v2.0/x.zip",
+                        "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                        "download_size": 1000,
+                        "install_size": 2000,
+                        "runtime": "ipc"
+                    }
+                ]
+            },
+            "pinned": false,
+            "repository_id": "46f88614eade3439",
+            "repository_name": "KiCad official repository"
+        },
+        {
+            "current_version": "0.2",
+            "install_timestamp": 1750000000,
+            "package": {
+                "$schema": "https://go.kicad.org/pcm/schemas/v1",
+                "name": "IPC Testing Windows",
+                "description": "IPC Testing Windows (fixture)",
+                "description_full": "IPC Testing Windows (fixture)",
+                "identifier": "org.example.ipc-testing-windows",
+                "type": "plugin",
+                "author": {
+                    "name": "Fixture Author",
+                    "contact": {
+                        "web": "https://example.org"
+                    }
+                },
+                "license": "MIT",
+                "resources": {
+                    "homepage": "https://github.com/example/ipc-testing-windows"
+                },
+                "versions": [
+                    {
+                        "version": "0.2",
+                        "status": "testing",
+                        "kicad_version": "10.0",
+                        "download_url": "https://github.com/example/x/releases/download/v0.2/x.zip",
+                        "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                        "download_size": 1000,
+                        "install_size": 2000,
+                        "runtime": "ipc",
+                        "platforms": [
+                            "windows"
+                        ]
+                    }
+                ]
+            },
+            "pinned": false,
+            "repository_id": "46f88614eade3439",
+            "repository_name": "KiCad official repository"
+        },
+        {
+            "current_version": "1.0",
+            "install_timestamp": 1750000000,
+            "package": {
+                "$schema": "https://go.kicad.org/pcm/schemas/v1",
+                "name": "Swig Declared",
+                "description": "Swig Declared (fixture)",
+                "description_full": "Swig Declared (fixture)",
+                "identifier": "org.example.swig-declared",
+                "type": "plugin",
+                "author": {
+                    "name": "Fixture Author",
+                    "contact": {
+                        "web": "https://example.org"
+                    }
+                },
+                "license": "MIT",
+                "resources": {
+                    "homepage": "https://github.com/example/swig-declared"
+                },
+                "versions": [
+                    {
+                        "version": "1.0",
+                        "status": "stable",
+                        "kicad_version": "8.0",
+                        "download_url": "https://github.com/example/x/releases/download/v1.0/x.zip",
+                        "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                        "download_size": 1000,
+                        "install_size": 2000,
+                        "runtime": "swig"
+                    }
+                ]
+            },
+            "pinned": true,
+            "repository_id": "46f88614eade3439",
+            "repository_name": "KiCad official repository"
+        },
+        {
+            "current_version": "2.0",
+            "install_timestamp": 1750000000,
+            "package": {
+                "$schema": "https://go.kicad.org/pcm/schemas/v1",
+                "name": "IPC Plain",
+                "description": "IPC Plain (fixture)",
+                "description_full": "IPC Plain (fixture)",
+                "identifier": "org.example.ipc-plain",
+                "type": "plugin",
+                "author": {
+                    "name": "Fixture Author",
+                    "contact": {
+                        "web": "https://example.org"
+                    }
+                },
+                "license": "MIT",
+                "resources": {
+                    "homepage": "https://github.com/example/ipc-plain"
+                },
+                "versions": [
+                    {
+                        "version": "2.0",
+                        "status": "stable",
+                        "kicad_version": "9.0",
+                        "download_url": "https://github.com/example/x/releases/download/v2.0/x.zip",
+                        "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                        "download_size": 1000,
+                        "install_size": 2000,
+                        "runtime": "ipc"
+                    },
+                    {
+                        "version": "1.0",
+                        "status": "stable",
+                        "kicad_version": "6.0",
+                        "download_url": "https://github.com/example/x/releases/download/v1.0/x.zip",
+                        "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                        "download_size": 1000,
+                        "install_size": 2000
+                    }
+                ]
+            },
+            "pinned": false,
+            "repository_id": "46f88614eade3439",
+            "repository_name": "KiCad official repository"
+        },
+        {
+            "current_version": "1.0",
+            "install_timestamp": 1750000000,
+            "package": {
+                "$schema": "https://go.kicad.org/pcm/schemas/v1",
+                "name": "A Theme",
+                "description": "A Theme (fixture)",
+                "description_full": "A Theme (fixture)",
+                "identifier": "org.example.theme",
+                "type": "colortheme",
+                "author": {
+                    "name": "Fixture Author",
+                    "contact": {
+                        "web": "https://example.org"
+                    }
+                },
+                "license": "MIT",
+                "resources": {
+                    "homepage": "https://github.com/example/theme"
+                },
+                "versions": [
+                    {
+                        "version": "1.0",
+                        "status": "stable",
+                        "kicad_version": "6.0",
+                        "download_url": "https://github.com/example/x/releases/download/v1.0/x.zip",
+                        "download_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                        "download_size": 1000,
+                        "install_size": 2000
+                    }
+                ]
+            },
+            "pinned": false,
+            "repository_id": "46f88614eade3439",
+            "repository_name": "KiCad official repository"
+        }
+    ]
+}

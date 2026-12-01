@@ -1,0 +1,21 @@
+{
+  "name": "swig-cliff",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Which KiCad PCM plugins have an IPC build before KiCad 11 drops SWIG plugins. A static readiness board, a nightly data job and a check for your own installed_packages.json.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node scripts/build-alternatives.mjs --check && node --test 'test/*.test.mjs'",
+    "build:alternatives": "node scripts/build-alternatives.mjs",
+    "update-data": "node scripts/update-data.mjs && node scripts/build-alternatives.mjs",
+    "start": "python3 -m http.server 8000"
+  },
+  "devDependencies": {
+    "js-yaml": "4.3.2",
+    "jsdom": "25.0.1"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
