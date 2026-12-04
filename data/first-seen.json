@@ -435,6 +435,16 @@
   "com.github.sparkfun.SparkFunKiCadPanelizer@1.4.2": "2026-06-19",
   "com.github.g200kg.kicad-gerberzipper2@2.0.6": "2026-06-23",
   "com.github.MitjaNemec.ReplicateLayout@5.0.0": "2026-08-16",
-  "com.github.adrianwest.bakery@2.1.0": "2026-09-13"
+  "com.github.adrianwest.bakery@2.1.0": "2026-09-13",
+  "ch.ethz.atuzlak.splitplane@0.7.0": "2026-12-04",
+  "com.github.drandyhaas.kicadroutingtools@0.24.3": "2026-12-04",
+  "com.github.drewsum.kipi@1.0.2": "2026-12-04",
+  "com.github.drewsum.kipi@1.0.1": "2026-12-04",
+  "com.github.jOaSbA.localize-dependencies@1.0.3": "2026-12-04",
+  "com.github.jOaSbA.localize-dependencies@1.0.2": "2026-12-04",
+  "com.github.spice-projects.kicad-xyce-plugin@1.4.3": "2026-12-04",
+  "com.github.spice-projects.kicad-xyce-plugin@1.4.2": "2026-12-04",
+  "com.github.spice-projects.kicad-xyce-plugin@1.4.1": "2026-12-04",
+  "com.github.vpkrishnakumar.pcb-assembly-guide@1.0.0": "2026-12-04"
  }
 }
