@@ -1,26 +1,26 @@
 {
  "schema": 1,
- "generated_at": "2026-12-19T10:12:36.850Z",
+ "generated_at": "2026-12-20T10:16:58.990Z",
  "target_kicad": "11.0",
  "index": {
   "repository_url": "https://repository.kicad.org/repository.json",
   "packages_url": "https://gitlab.com/kicad/addons/repository/-/raw/main/packages.json",
-  "sha256": "96bcbfa2146e6fe0f533772cca5b0b87717df8a24a4e29a15ab4b2a53aec99ec",
+  "sha256": "9b0c32460d661281a8ac877a7370461ec311d705928b5cecd44e92d3d38b21eb",
   "sha256_verified": true,
-  "update_time_utc": "2026-12-04 11:01:48",
+  "update_time_utc": "2026-12-19 11:01:55",
   "schema_version": 2
  },
  "counts": {
-  "plugins": 118,
+  "plugins": 119,
   "ipc": 26,
-  "swig": 91,
+  "swig": 92,
   "ipc-check": 1,
   "unknown": 0
  },
  "github": {
   "complete": true,
   "errors": [],
-  "fetched_at": "2026-12-19T10:12:36.850Z"
+  "fetched_at": "2026-12-20T10:16:58.990Z"
  },
  "plugins": [
   {
@@ -171,11 +171,11 @@
    "github": {
     "full_name": "freerouting/freerouting",
     "url": "https://github.com/freerouting/freerouting",
-    "stars": 2399,
+    "stars": 2404,
     "pushed_at": "2026-12-16T15:16:51Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [
      {
       "number": 1341,
@@ -184,7 +184,7 @@
       "is_pr": false
      }
     ],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -260,12 +260,12 @@
     "full_name": "atuzlak/kicad-splitplane",
     "url": "https://github.com/atuzlak/kicad-splitplane",
     "stars": 6,
-    "pushed_at": "2026-12-19T03:21:49Z",
+    "pushed_at": "2026-12-20T03:22:34Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -327,9 +327,9 @@
     "pushed_at": "2026-04-22T11:26:02Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -419,13 +419,13 @@
    "github": {
     "full_name": "alsoknownasfoo/SpinRender",
     "url": "https://github.com/alsoknownasfoo/SpinRender",
-    "stars": 13,
+    "stars": 14,
     "pushed_at": "2026-10-06T20:53:39Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -600,13 +600,13 @@
    "github": {
     "full_name": "30350n/pcb2blender",
     "url": "https://github.com/30350n/pcb2blender",
-    "stars": 809,
+    "stars": 810,
     "pushed_at": "2026-04-21T10:09:45Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -673,9 +673,9 @@
     "pushed_at": "2025-02-22T15:40:29Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -852,13 +852,13 @@
    "github": {
     "full_name": "adamws/kicad-kbplacer",
     "url": "https://github.com/adamws/kicad-kbplacer",
-    "stars": 552,
-    "pushed_at": "2026-12-16T16:14:45Z",
+    "stars": 553,
+    "pushed_at": "2026-12-20T09:43:57Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -943,9 +943,9 @@
     "pushed_at": "2026-10-21T20:30:12Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -1025,9 +1025,9 @@
     "pushed_at": "2026-10-31T19:13:51Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -1080,9 +1080,9 @@
     "pushed_at": "2026-09-30T11:57:39Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -1135,9 +1135,9 @@
     "pushed_at": "2026-08-05T07:57:38Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -1190,9 +1190,9 @@
     "pushed_at": "2026-08-05T07:57:30Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -1245,9 +1245,9 @@
     "pushed_at": "2026-07-07T23:59:11Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -1384,9 +1384,9 @@
     "pushed_at": "2026-09-29T12:17:32Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -1446,9 +1446,9 @@
     "pushed_at": "2026-04-18T11:39:01Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -1524,7 +1524,7 @@
     "pushed_at": "2026-10-21T04:55:09Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [
      {
       "number": 10,
@@ -1533,7 +1533,7 @@
       "is_pr": false
      }
     ],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -1597,13 +1597,13 @@
    "github": {
     "full_name": "bennymeg/Fabrication-Toolkit",
     "url": "https://github.com/bennymeg/Fabrication-Toolkit",
-    "stars": 722,
+    "stars": 723,
     "pushed_at": "2026-09-29T19:59:09Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -1662,9 +1662,9 @@
     "pushed_at": "2026-09-29T15:28:23Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -1731,9 +1731,9 @@
     "pushed_at": "2026-04-23T18:19:00Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -1786,9 +1786,9 @@
     "pushed_at": "2024-06-09T15:03:56Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -1844,12 +1844,12 @@
     "full_name": "danielboston38/prefab-gate",
     "url": "https://github.com/danielboston38/prefab-gate",
     "stars": 0,
-    "pushed_at": "2026-11-25T20:42:10Z",
+    "pushed_at": "2026-12-20T02:47:53Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -1976,7 +1976,7 @@
     "pushed_at": "2025-10-14T10:02:25Z",
     "archived": false,
     "fork": true,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [
      {
       "number": 27,
@@ -1991,7 +1991,7 @@
       "is_pr": true
      }
     ],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -2163,11 +2163,11 @@
    "github": {
     "full_name": "drandyhaas/KiCadRoutingTools",
     "url": "https://github.com/drandyhaas/KiCadRoutingTools",
-    "stars": 971,
-    "pushed_at": "2026-12-18T12:38:50Z",
+    "stars": 974,
+    "pushed_at": "2026-12-20T04:13:52Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [
      {
       "number": 2245,
@@ -2176,7 +2176,7 @@
       "is_pr": false
      }
     ],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -2277,13 +2277,13 @@
    "github": {
     "full_name": "drewsum/KiPI",
     "url": "https://github.com/drewsum/KiPI",
-    "stars": 166,
-    "pushed_at": "2026-12-19T09:08:34Z",
+    "stars": 167,
+    "pushed_at": "2026-12-20T09:17:31Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -2346,9 +2346,9 @@
     "pushed_at": "2026-10-15T04:19:15Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -2428,9 +2428,9 @@
     "pushed_at": "2024-11-09T10:35:16Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -2498,9 +2498,9 @@
     "pushed_at": "2024-11-11T13:11:28Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -2575,9 +2575,9 @@
     "pushed_at": "2026-12-10T02:54:19Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -2640,9 +2640,9 @@
     "pushed_at": "2026-10-25T04:33:17Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -2714,9 +2714,9 @@
     "pushed_at": "2026-06-28T07:00:39Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -2779,9 +2779,9 @@
     "pushed_at": "2026-01-24T11:00:16Z",
     "archived": true,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -2834,9 +2834,9 @@
     "pushed_at": "2026-09-18T03:22:50Z",
     "archived": true,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -2903,7 +2903,7 @@
     "pushed_at": "2026-04-09T12:00:50Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [
      {
       "number": 148,
@@ -2912,7 +2912,7 @@
       "is_pr": false
      }
     ],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -2965,9 +2965,9 @@
     "pushed_at": "2025-04-21T12:30:15Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -3020,9 +3020,9 @@
     "pushed_at": "2025-11-22T18:20:00Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -3075,9 +3075,9 @@
     "pushed_at": "2026-10-12T06:11:58Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -3144,9 +3144,9 @@
     "pushed_at": "2026-10-26T10:36:11Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -3199,9 +3199,9 @@
     "pushed_at": "2026-05-13T06:58:56Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -3254,9 +3254,9 @@
     "pushed_at": "2025-04-12T11:23:48Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -3309,9 +3309,9 @@
     "pushed_at": "2026-05-13T07:26:18Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -3390,9 +3390,9 @@
     "pushed_at": "2025-09-05T18:46:31Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -3445,9 +3445,9 @@
     "pushed_at": "2025-06-06T15:41:18Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -3531,9 +3531,9 @@
     "pushed_at": "2026-11-09T15:31:40Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -3697,9 +3697,9 @@
     "pushed_at": "2026-12-17T15:54:35Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -3755,9 +3755,9 @@
     "pushed_at": "2024-09-18T18:36:16Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -3810,9 +3810,9 @@
     "pushed_at": "2024-01-15T16:52:48Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -3953,7 +3953,7 @@
     "pushed_at": "2026-03-17T08:03:03Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [
      {
       "number": 100,
@@ -3974,7 +3974,7 @@
       "is_pr": false
      }
     ],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -4048,9 +4048,9 @@
     "pushed_at": "2026-09-22T07:42:54Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -4103,9 +4103,9 @@
     "pushed_at": "2026-06-01T10:47:25Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -4170,9 +4170,9 @@
     "pushed_at": "2026-12-06T22:12:43Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -4229,9 +4229,9 @@
     "pushed_at": "2026-05-26T10:21:37Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -4347,9 +4347,9 @@
     "pushed_at": "2026-12-09T06:46:23Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -4416,9 +4416,9 @@
     "pushed_at": "2026-12-09T07:08:43Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -4580,9 +4580,9 @@
     "pushed_at": "2026-11-29T19:00:58Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -4651,9 +4651,9 @@
     "pushed_at": "2026-04-08T10:28:15Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -4768,9 +4768,9 @@
     "pushed_at": "2026-04-08T10:28:42Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -4885,9 +4885,9 @@
     "pushed_at": "2026-08-23T18:27:06Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -4990,9 +4990,9 @@
     "pushed_at": "2026-05-07T12:07:10Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -5058,9 +5058,9 @@
     "pushed_at": "2026-04-08T10:27:29Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -5183,9 +5183,9 @@
     "pushed_at": "2024-12-04T21:38:13Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -5256,7 +5256,7 @@
     "pushed_at": "2026-11-11T12:50:54Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [
      {
       "number": 39,
@@ -5265,7 +5265,7 @@
       "is_pr": true
      }
     ],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -5321,9 +5321,9 @@
     "pushed_at": "2026-08-12T15:13:14Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -5397,9 +5397,9 @@
     "pushed_at": "2026-03-29T06:07:19Z",
     "archived": false,
     "fork": true,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -5463,9 +5463,9 @@
     "pushed_at": "2026-09-14T09:29:59Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -5535,9 +5535,9 @@
     "pushed_at": "2026-09-14T13:00:11Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -5576,9 +5576,9 @@
     "pushed_at": "2023-04-28T02:07:51Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": null,
@@ -5614,9 +5614,9 @@
     "pushed_at": "2023-04-28T01:37:25Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": null,
@@ -5666,9 +5666,9 @@
     "pushed_at": "2026-03-31T01:47:25Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -5721,9 +5721,9 @@
     "pushed_at": "2026-03-31T05:45:28Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -5784,13 +5784,13 @@
    "github": {
     "full_name": "riehlies/kisi",
     "url": "https://github.com/riehlies/kisi",
-    "stars": 28,
-    "pushed_at": "2026-12-19T08:12:45Z",
+    "stars": 29,
+    "pushed_at": "2026-12-19T22:58:28Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -5864,13 +5864,13 @@
    "github": {
     "full_name": "sagarHackeD/Place_By_Sch_KiCad",
     "url": "https://github.com/sagarHackeD/Place_By_Sch_KiCad",
-    "stars": 2,
+    "stars": 3,
     "pushed_at": "2026-03-14T08:28:18Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -5957,9 +5957,9 @@
     "pushed_at": "2026-10-11T17:36:15Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -6012,9 +6012,9 @@
     "pushed_at": "2024-07-13T20:31:04Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -6109,9 +6109,9 @@
     "pushed_at": "2026-11-29T10:58:20Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -6164,9 +6164,9 @@
     "pushed_at": "2024-07-31T18:27:51Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -6230,9 +6230,9 @@
     "pushed_at": "2026-10-14T07:18:12Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -6299,9 +6299,9 @@
     "pushed_at": "2026-11-20T12:02:48Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -6357,9 +6357,9 @@
     "pushed_at": "2024-05-30T16:28:33Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -6412,9 +6412,9 @@
     "pushed_at": "2026-09-28T15:39:48Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -6467,9 +6467,9 @@
     "pushed_at": "2026-09-29T11:14:58Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -6652,10 +6652,10 @@
     "full_name": "spice-projects/xyce-studio",
     "url": "https://github.com/spice-projects/xyce-studio",
     "stars": 12,
-    "pushed_at": "2026-12-17T23:00:38Z",
+    "pushed_at": "2026-12-20T00:41:31Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [
      {
       "number": 310,
@@ -6664,7 +6664,7 @@
       "is_pr": false
      }
     ],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -6813,9 +6813,9 @@
     "pushed_at": "2026-10-20T13:25:36Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -6908,9 +6908,9 @@
     "pushed_at": "2026-10-18T19:14:49Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -6990,9 +6990,9 @@
     "pushed_at": "2026-06-03T12:00:45Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -7076,9 +7076,9 @@
     "pushed_at": "2025-10-19T18:50:28Z",
     "archived": false,
     "fork": true,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -7145,9 +7145,9 @@
     "pushed_at": "2025-06-27T00:28:15Z",
     "archived": false,
     "fork": true,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -7211,9 +7211,9 @@
     "pushed_at": "2024-06-15T19:25:42Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -7287,9 +7287,9 @@
     "pushed_at": "2026-11-18T21:00:35Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -7350,9 +7350,9 @@
     "pushed_at": "2023-05-13T06:41:29Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -7415,13 +7415,76 @@
     "pushed_at": "2026-09-08T17:38:41Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
      "date": "2026-10-27",
+     "on_or_before": false
+    },
+    "ipc": null
+   }
+  },
+  {
+   "identifier": "com.github.volodask.dps-engraver",
+   "name": "DPS Engraver",
+   "description": "Make PCBs with a diode laser (GRBL) or CNC engraver (FluidNC) straight from KiCad",
+   "type": "plugin",
+   "category": "general",
+   "author": "Vladimír Zibura",
+   "license": "GPL-3.0",
+   "tags": [
+    "pcb",
+    "laser",
+    "cnc",
+    "gcode",
+    "grbl",
+    "fluidnc",
+    "fabrication"
+   ],
+   "repo": {
+    "host": "github",
+    "owner": "VolodaSk",
+    "name": "dps-engraver",
+    "url": "https://github.com/VolodaSk/dps-engraver"
+   },
+   "status": "swig",
+   "flags": [
+    "latest-runtime-absent"
+   ],
+   "latest": {
+    "version": "1.67",
+    "runtime": null,
+    "kicad_version": "9.0",
+    "kicad_version_max": null,
+    "status": "stable"
+   },
+   "ipc_version": null,
+   "versions": [
+    {
+     "version": "1.67",
+     "runtime": null,
+     "kicad_version": "9.0",
+     "kicad_version_max": null,
+     "status": "stable"
+    }
+   ],
+   "github": {
+    "full_name": "VolodaSk/dps-engraver",
+    "url": "https://github.com/VolodaSk/dps-engraver",
+    "stars": 1,
+    "pushed_at": "2026-12-20T07:04:09Z",
+    "archived": false,
+    "fork": false,
+    "fetched_at": "2026-12-20T10:16:58.990Z",
+    "issues": [],
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
+   },
+   "first_seen": {
+    "latest": {
+     "date": "2026-12-20",
      "on_or_before": false
     },
     "ipc": null
@@ -7476,9 +7539,9 @@
     "pushed_at": "2026-11-16T19:43:30Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -7533,7 +7596,7 @@
     "pushed_at": "2026-10-14T19:14:20Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [
      {
       "number": 65,
@@ -7542,7 +7605,7 @@
       "is_pr": false
      }
     ],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -7591,11 +7654,11 @@
    "github": {
     "full_name": "yaqwsx/KiKit",
     "url": "https://github.com/yaqwsx/KiKit",
-    "stars": 2090,
+    "stars": 2092,
     "pushed_at": "2026-11-08T17:09:48Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [
      {
       "number": 814,
@@ -7604,7 +7667,7 @@
       "is_pr": false
      }
     ],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -7661,9 +7724,9 @@
     "pushed_at": "2026-10-27T23:15:20Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -7722,9 +7785,9 @@
     "pushed_at": "2026-10-29T14:25:18Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -7816,9 +7879,9 @@
     "pushed_at": "2026-11-14T08:51:54Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -7874,9 +7937,9 @@
     "pushed_at": "2026-10-29T02:05:48Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -8402,9 +8465,9 @@
     "pushed_at": "2026-11-10T10:34:44Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -8476,9 +8539,9 @@
     "pushed_at": "2026-11-30T08:03:51Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -8534,7 +8597,7 @@
     "pushed_at": "2026-05-26T15:27:43Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [
      {
       "number": 9,
@@ -8543,7 +8606,7 @@
       "is_pr": false
      }
     ],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -8630,9 +8693,9 @@
     "pushed_at": "2026-08-31T12:24:39Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -8758,9 +8821,9 @@
     "pushed_at": "2023-10-30T14:29:36Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -8862,9 +8925,9 @@
     "pushed_at": "2026-10-12T09:47:44Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -8980,11 +9043,11 @@
    "github": {
     "full_name": "openscopeproject/InteractiveHtmlBom",
     "url": "https://github.com/openscopeproject/InteractiveHtmlBom",
-    "stars": 4693,
-    "pushed_at": "2026-12-10T01:30:42Z",
+    "stars": 4694,
+    "pushed_at": "2026-12-20T02:32:11Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [
      {
       "number": 555,
@@ -8999,7 +9062,7 @@
       "is_pr": false
      }
     ],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -9067,9 +9130,9 @@
     "pushed_at": "2024-04-18T07:19:32Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -9252,9 +9315,9 @@
     "pushed_at": "2026-08-29T02:13:22Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {
@@ -9329,9 +9392,9 @@
     "pushed_at": "2026-09-10T08:05:54Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-19T10:12:36.850Z",
+    "fetched_at": "2026-12-20T10:16:58.990Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-19T10:12:36.850Z"
+    "issues_fetched_at": "2026-12-20T10:16:58.990Z"
    },
    "first_seen": {
     "latest": {

@@ -763,5 +763,14 @@
   "swig": 91,
   "check": 1,
   "index_updated": "2026-12-04 11:01:48"
+ },
+ {
+  "date": "2026-12-20",
+  "source": "nightly",
+  "plugins": 119,
+  "ipc": 26,
+  "swig": 92,
+  "check": 1,
+  "index_updated": "2026-12-19 11:01:55"
  }
 ]
