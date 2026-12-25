@@ -1,26 +1,26 @@
 {
  "schema": 1,
- "generated_at": "2026-12-22T11:52:33.694Z",
+ "generated_at": "2026-12-25T11:41:00.416Z",
  "target_kicad": "11.0",
  "index": {
   "repository_url": "https://repository.kicad.org/repository.json",
   "packages_url": "https://gitlab.com/kicad/addons/repository/-/raw/main/packages.json",
-  "sha256": "447c1b74ff4e2c8590429cf9e315c3258e88c05b3ffb48dfda156f1113686e4c",
+  "sha256": "a4d94636df9c6085bb92576644a048736e3f0c88d346c9552a13b6cc8a5572ae",
   "sha256_verified": true,
-  "update_time_utc": "2026-12-22 11:02:01",
+  "update_time_utc": "2026-12-25 11:02:01",
   "schema_version": 2
  },
  "counts": {
-  "plugins": 130,
-  "ipc": 31,
-  "swig": 97,
-  "ipc-check": 2,
+  "plugins": 135,
+  "ipc": 33,
+  "swig": 98,
+  "ipc-check": 4,
   "unknown": 0
  },
  "github": {
   "complete": true,
   "errors": [],
-  "fetched_at": "2026-12-22T11:52:33.694Z"
+  "fetched_at": "2026-12-25T11:41:00.416Z"
  },
  "plugins": [
   {
@@ -171,13 +171,13 @@
    "github": {
     "full_name": "freerouting/freerouting",
     "url": "https://github.com/freerouting/freerouting",
-    "stars": 2413,
+    "stars": 2430,
     "pushed_at": "2026-12-22T11:25:05Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -281,12 +281,12 @@
     "full_name": "atuzlak/kicad-splitplane",
     "url": "https://github.com/atuzlak/kicad-splitplane",
     "stars": 6,
-    "pushed_at": "2026-12-22T03:22:28Z",
+    "pushed_at": "2026-12-25T03:23:40Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -348,9 +348,9 @@
     "pushed_at": "2026-04-22T11:26:02Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -444,9 +444,9 @@
     "pushed_at": "2026-10-06T20:53:39Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -621,13 +621,13 @@
    "github": {
     "full_name": "30350n/pcb2blender",
     "url": "https://github.com/30350n/pcb2blender",
-    "stars": 811,
+    "stars": 815,
     "pushed_at": "2026-04-21T10:09:45Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -694,9 +694,9 @@
     "pushed_at": "2025-02-22T15:40:29Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -873,13 +873,13 @@
    "github": {
     "full_name": "adamws/kicad-kbplacer",
     "url": "https://github.com/adamws/kicad-kbplacer",
-    "stars": 553,
-    "pushed_at": "2026-12-22T10:42:33Z",
+    "stars": 552,
+    "pushed_at": "2026-12-25T09:40:31Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -964,9 +964,9 @@
     "pushed_at": "2026-10-21T20:30:12Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -1046,9 +1046,9 @@
     "pushed_at": "2026-10-31T19:13:51Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -1101,9 +1101,9 @@
     "pushed_at": "2026-09-30T11:57:39Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -1156,9 +1156,9 @@
     "pushed_at": "2026-08-05T07:57:38Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -1211,9 +1211,9 @@
     "pushed_at": "2026-08-05T07:57:30Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -1266,9 +1266,9 @@
     "pushed_at": "2026-07-07T23:59:11Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -1405,9 +1405,9 @@
     "pushed_at": "2026-09-29T12:17:32Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -1467,9 +1467,9 @@
     "pushed_at": "2026-04-18T11:39:01Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -1545,7 +1545,7 @@
     "pushed_at": "2026-10-21T04:55:09Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [
      {
       "number": 10,
@@ -1554,7 +1554,7 @@
       "is_pr": false
      }
     ],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -1618,13 +1618,13 @@
    "github": {
     "full_name": "bennymeg/Fabrication-Toolkit",
     "url": "https://github.com/bennymeg/Fabrication-Toolkit",
-    "stars": 723,
+    "stars": 724,
     "pushed_at": "2026-09-29T19:59:09Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -1683,9 +1683,9 @@
     "pushed_at": "2026-09-29T15:28:23Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -1759,9 +1759,9 @@
     "pushed_at": "2026-12-09T07:03:48Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -1828,9 +1828,9 @@
     "pushed_at": "2026-04-23T18:19:00Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -1879,13 +1879,13 @@
    "github": {
     "full_name": "cooked/kimotor",
     "url": "https://github.com/cooked/kimotor",
-    "stars": 99,
+    "stars": 106,
     "pushed_at": "2024-06-09T15:03:56Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -1977,35 +1977,113 @@
    "github": {
     "full_name": "Copperpour/Copperpour",
     "url": "https://github.com/Copperpour/Copperpour",
-    "stars": 80,
-    "pushed_at": "2026-12-22T11:17:00Z",
+    "stars": 81,
+    "pushed_at": "2026-12-25T09:11:57Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [
      {
-      "number": 1757,
-      "title": "fix(pcb): keep footprint rule areas in place on KiCad 11",
-      "url": "https://github.com/Copperpour/Copperpour/pull/1757",
+      "number": 1915,
+      "title": "fix(schematic): read KiCad 11 items in the editor selection",
+      "url": "https://github.com/Copperpour/Copperpour/pull/1915",
       "is_pr": true
      },
      {
-      "number": 1755,
-      "title": "bug(pcb): update_footprints_from_library plans graphics changes on KiCad 11 for footprints that match their library",
-      "url": "https://github.com/Copperpour/Copperpour/issues/1755",
+      "number": 1913,
+      "title": "bug(ipc): mutate_editor_selection hides an applied change when its readback fails",
+      "url": "https://github.com/Copperpour/Copperpour/issues/1913",
       "is_pr": false
      },
      {
-      "number": 1680,
-      "title": "bug(pcb): KiCad 11 footprint rule areas are misplaced by set_component_placements and update_footprints_from_library",
-      "url": "https://github.com/Copperpour/Copperpour/issues/1680",
+      "number": 1910,
+      "title": "bug(library): footprint readers ignore elliptical shapes from KiCad 11",
+      "url": "https://github.com/Copperpour/Copperpour/issues/1910",
       "is_pr": false
      },
      {
-      "number": 1243,
-      "title": "routing: use KiCad 11 IPC for native Specctra DSN export",
-      "url": "https://github.com/Copperpour/Copperpour/issues/1243",
+      "number": 1908,
+      "title": "fix(schematic): name symbol pins, not pads, in KiCad 11 project scope",
+      "url": "https://github.com/Copperpour/Copperpour/pull/1908",
+      "is_pr": true
+     },
+     {
+      "number": 1903,
+      "title": "bug(pcb): live moves refuse footprints with a KiCad 11 extruded 3D body",
+      "url": "https://github.com/Copperpour/Copperpour/issues/1903",
       "is_pr": false
+     },
+     {
+      "number": 1902,
+      "title": "bug(schematic): get_net_connections with project scope reports pad numbers as pins on KiCad 11",
+      "url": "https://github.com/Copperpour/Copperpour/issues/1902",
+      "is_pr": false
+     },
+     {
+      "number": 1900,
+      "title": "bug(pcb): query_pcb_items fails and transform_pcb_items reports a false move on a KiCad 11 ellipse",
+      "url": "https://github.com/Copperpour/Copperpour/issues/1900",
+      "is_pr": false
+     },
+     {
+      "number": 1899,
+      "title": "bug(pcb): live moves and edits erase KiCad 11 custom properties, footprint ellipses and thieving settings",
+      "url": "https://github.com/Copperpour/Copperpour/issues/1899",
+      "is_pr": false
+     },
+     {
+      "number": 1898,
+      "title": "enhancement: support KiCad 11 net chains",
+      "url": "https://github.com/Copperpour/Copperpour/issues/1898",
+      "is_pr": false
+     },
+     {
+      "number": 1897,
+      "title": "enhancement(pcb): support KiCad 11 via stitching and guard areas",
+      "url": "https://github.com/Copperpour/Copperpour/issues/1897",
+      "is_pr": false
+     },
+     {
+      "number": 1896,
+      "title": "enhancement(verification): run DRC and edit design rules on the live board over KiCad 11 IPC",
+      "url": "https://github.com/Copperpour/Copperpour/issues/1896",
+      "is_pr": false
+     },
+     {
+      "number": 1894,
+      "title": "enhancement(manufacturing): inspect, compare and render Gerber files with KiCad 11",
+      "url": "https://github.com/Copperpour/Copperpour/issues/1894",
+      "is_pr": false
+     },
+     {
+      "number": 1893,
+      "title": "enhancement: export a design to an older KiCad format with KiCad 11's downgrade commands",
+      "url": "https://github.com/Copperpour/Copperpour/issues/1893",
+      "is_pr": false
+     },
+     {
+      "number": 1892,
+      "title": "enhancement: compare two versions of a board, schematic, symbol or footprint with KiCad 11's diff",
+      "url": "https://github.com/Copperpour/Copperpour/issues/1892",
+      "is_pr": false
+     },
+     {
+      "number": 1884,
+      "title": "bug(schematic): get_editor_selection and mutate_editor_selection fail on KiCad 11 when a symbol or wire is selected",
+      "url": "https://github.com/Copperpour/Copperpour/issues/1884",
+      "is_pr": false
+     },
+     {
+      "number": 1883,
+      "title": "Track live schematic editing over KiCad 11's IPC API",
+      "url": "https://github.com/Copperpour/Copperpour/issues/1883",
+      "is_pr": false
+     },
+     {
+      "number": 1854,
+      "title": "docs: state KiCad 11 support alongside KiCad 10",
+      "url": "https://github.com/Copperpour/Copperpour/pull/1854",
+      "is_pr": true
      },
      {
       "number": 1240,
@@ -2017,12 +2095,6 @@
       "number": 461,
       "title": "Installation & guidance delivery: serve skills over MCP, keep init opt-in, KiCad 11-proof setup",
       "url": "https://github.com/Copperpour/Copperpour/issues/461",
-      "is_pr": false
-     },
-     {
-      "number": 80,
-      "title": "Enable guarded live copper-layer expansion through KiCad IPC",
-      "url": "https://github.com/Copperpour/Copperpour/issues/80",
       "is_pr": false
      },
      {
@@ -2038,7 +2110,7 @@
       "is_pr": false
      }
     ],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -2100,9 +2172,9 @@
     "pushed_at": "2026-12-20T02:47:53Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -2225,11 +2297,11 @@
    "github": {
     "full_name": "DIaLOGIKa-GmbH/kicad-coil-creator",
     "url": "https://github.com/DIaLOGIKa-GmbH/kicad-coil-creator",
-    "stars": 36,
+    "stars": 37,
     "pushed_at": "2025-10-14T10:02:25Z",
     "archived": false,
     "fork": true,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [
      {
       "number": 27,
@@ -2244,7 +2316,7 @@
       "is_pr": true
      }
     ],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -2416,11 +2488,11 @@
    "github": {
     "full_name": "drandyhaas/KiCadRoutingTools",
     "url": "https://github.com/drandyhaas/KiCadRoutingTools",
-    "stars": 984,
-    "pushed_at": "2026-12-21T15:07:38Z",
+    "stars": 998,
+    "pushed_at": "2026-12-25T08:40:53Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [
      {
       "number": 2245,
@@ -2429,7 +2501,7 @@
       "is_pr": false
      }
     ],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -2530,13 +2602,13 @@
    "github": {
     "full_name": "drewsum/KiPI",
     "url": "https://github.com/drewsum/KiPI",
-    "stars": 170,
-    "pushed_at": "2026-12-22T10:07:31Z",
+    "stars": 174,
+    "pushed_at": "2026-12-25T10:25:31Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -2599,9 +2671,9 @@
     "pushed_at": "2026-10-15T04:19:15Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -2681,9 +2753,9 @@
     "pushed_at": "2024-11-09T10:35:16Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -2751,9 +2823,9 @@
     "pushed_at": "2024-11-11T13:11:28Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -2844,12 +2916,12 @@
     "full_name": "F-Blaze/VelaTrace",
     "url": "https://github.com/F-Blaze/VelaTrace",
     "stars": 6,
-    "pushed_at": "2026-12-22T04:49:38Z",
+    "pushed_at": "2026-12-22T20:49:42Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -2912,9 +2984,9 @@
     "pushed_at": "2026-10-25T04:33:17Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -2986,9 +3058,9 @@
     "pushed_at": "2026-06-28T07:00:39Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -3051,9 +3123,9 @@
     "pushed_at": "2026-01-24T11:00:16Z",
     "archived": true,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -3106,9 +3178,9 @@
     "pushed_at": "2026-09-18T03:22:50Z",
     "archived": true,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -3175,7 +3247,7 @@
     "pushed_at": "2026-04-09T12:00:50Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [
      {
       "number": 148,
@@ -3184,7 +3256,7 @@
       "is_pr": false
      }
     ],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -3237,9 +3309,9 @@
     "pushed_at": "2025-04-21T12:30:15Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -3292,9 +3364,9 @@
     "pushed_at": "2025-11-22T18:20:00Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -3347,9 +3419,9 @@
     "pushed_at": "2026-10-12T06:11:58Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -3416,9 +3488,9 @@
     "pushed_at": "2026-10-26T10:36:11Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -3471,9 +3543,9 @@
     "pushed_at": "2026-05-13T06:58:56Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -3526,9 +3598,9 @@
     "pushed_at": "2025-04-12T11:23:48Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -3581,9 +3653,9 @@
     "pushed_at": "2026-05-13T07:26:18Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -3662,9 +3734,9 @@
     "pushed_at": "2025-09-05T18:46:31Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -3717,9 +3789,9 @@
     "pushed_at": "2025-06-06T15:41:18Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -3772,9 +3844,9 @@
     "pushed_at": "2026-12-04T02:04:03Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -3787,7 +3859,7 @@
   {
    "identifier": "com.github.jOaSbA.localize-dependencies",
    "name": "Localize Dependencies",
-   "description": "Copy a project's external symbols, footprints and 3D models into local libraries so it opens on any machine. IPC-based (KiCad 10+) and reversible.",
+   "description": "Copy a project's external symbols, footprints and 3D models into local libraries so it opens on any machine. IPC-based (KiCad 9+) and reversible.",
    "type": "plugin",
    "category": "general",
    "author": "jOaSbA",
@@ -3808,20 +3880,27 @@
    "status": "ipc",
    "flags": [],
    "latest": {
-    "version": "1.0.3",
+    "version": "1.1.0",
     "runtime": "ipc",
-    "kicad_version": "10.0",
+    "kicad_version": "9.0",
     "kicad_version_max": null,
     "status": "stable"
    },
    "ipc_version": {
-    "version": "1.0.3",
+    "version": "1.1.0",
     "runtime": "ipc",
-    "kicad_version": "10.0",
+    "kicad_version": "9.0",
     "kicad_version_max": null,
     "status": "stable"
    },
    "versions": [
+    {
+     "version": "1.1.0",
+     "runtime": "ipc",
+     "kicad_version": "9.0",
+     "kicad_version_max": null,
+     "status": "stable"
+    },
     {
      "version": "1.0.3",
      "runtime": "ipc",
@@ -3855,20 +3934,20 @@
     "full_name": "jOaSbA/localize-dependencies",
     "url": "https://github.com/jOaSbA/localize-dependencies",
     "stars": 4,
-    "pushed_at": "2026-11-09T15:31:40Z",
+    "pushed_at": "2026-12-24T14:16:20Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
-     "date": "2026-12-04",
+     "date": "2026-12-25",
      "on_or_before": false
     },
     "ipc": {
-     "date": "2026-12-04",
+     "date": "2026-12-25",
      "on_or_before": false
     }
    }
@@ -4048,13 +4127,13 @@
    "github": {
     "full_name": "jOaSbA/via-stitching",
     "url": "https://github.com/jOaSbA/via-stitching",
-    "stars": 8,
+    "stars": 9,
     "pushed_at": "2026-12-17T15:54:35Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -4110,9 +4189,9 @@
     "pushed_at": "2024-09-18T18:36:16Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -4165,9 +4244,9 @@
     "pushed_at": "2024-01-15T16:52:48Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -4308,7 +4387,7 @@
     "pushed_at": "2026-03-17T08:03:03Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [
      {
       "number": 100,
@@ -4329,7 +4408,7 @@
       "is_pr": false
      }
     ],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -4403,9 +4482,9 @@
     "pushed_at": "2026-09-22T07:42:54Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -4454,17 +4533,140 @@
    "github": {
     "full_name": "kicadlab/CopperFiller",
     "url": "https://github.com/kicadlab/CopperFiller",
-    "stars": 2,
+    "stars": 3,
     "pushed_at": "2026-06-01T10:47:25Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
      "date": "2026-05-31",
+     "on_or_before": false
+    },
+    "ipc": null
+   }
+  },
+  {
+   "identifier": "com.github.krishnawa.ingot",
+   "name": "Ingot",
+   "description": "One click production release: fab, assembly and documentation outputs.",
+   "type": "plugin",
+   "category": "general",
+   "author": "Krishnawa",
+   "license": "MIT",
+   "tags": [
+    "fabrication",
+    "assembly",
+    "bom",
+    "documentation",
+    "gerber"
+   ],
+   "repo": {
+    "host": "github",
+    "owner": "Krishnawa",
+    "name": "FORGE",
+    "url": "https://github.com/Krishnawa/FORGE"
+   },
+   "status": "ipc",
+   "flags": [],
+   "latest": {
+    "version": "1.4.0",
+    "runtime": "ipc",
+    "kicad_version": "9.0",
+    "kicad_version_max": null,
+    "status": "stable"
+   },
+   "ipc_version": {
+    "version": "1.4.0",
+    "runtime": "ipc",
+    "kicad_version": "9.0",
+    "kicad_version_max": null,
+    "status": "stable"
+   },
+   "versions": [
+    {
+     "version": "1.4.0",
+     "runtime": "ipc",
+     "kicad_version": "9.0",
+     "kicad_version_max": null,
+     "status": "stable"
+    }
+   ],
+   "github": {
+    "full_name": "Krishnawa/FORGE",
+    "url": "https://github.com/Krishnawa/FORGE",
+    "stars": 0,
+    "pushed_at": "2026-12-24T02:08:56Z",
+    "archived": false,
+    "fork": false,
+    "fetched_at": "2026-12-25T11:41:00.416Z",
+    "issues": [],
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
+   },
+   "first_seen": {
+    "latest": {
+     "date": "2026-12-25",
+     "on_or_before": false
+    },
+    "ipc": {
+     "date": "2026-12-25",
+     "on_or_before": false
+    }
+   }
+  },
+  {
+   "identifier": "com.github.Ktitouche.padpour",
+   "name": "Pad Pour",
+   "description": "Copper zone whose outline fits the selected pads",
+   "type": "plugin",
+   "category": "general",
+   "author": "Ktitouche",
+   "license": "MIT",
+   "tags": [],
+   "repo": {
+    "host": "github",
+    "owner": "Ktitouche",
+    "name": "pad-pour",
+    "url": "https://github.com/Ktitouche/pad-pour"
+   },
+   "status": "swig",
+   "flags": [
+    "latest-runtime-absent"
+   ],
+   "latest": {
+    "version": "1.0.0",
+    "runtime": null,
+    "kicad_version": "10.0",
+    "kicad_version_max": null,
+    "status": "stable"
+   },
+   "ipc_version": null,
+   "versions": [
+    {
+     "version": "1.0.0",
+     "runtime": null,
+     "kicad_version": "10.0",
+     "kicad_version_max": null,
+     "status": "stable"
+    }
+   ],
+   "github": {
+    "full_name": "Ktitouche/pad-pour",
+    "url": "https://github.com/Ktitouche/pad-pour",
+    "stars": 0,
+    "pushed_at": "2026-12-20T20:13:07Z",
+    "archived": false,
+    "fork": false,
+    "fetched_at": "2026-12-25T11:41:00.416Z",
+    "issues": [],
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
+   },
+   "first_seen": {
+    "latest": {
+     "date": "2026-12-25",
      "on_or_before": false
     },
     "ipc": null
@@ -4535,13 +4737,13 @@
    "github": {
     "full_name": "lou270/pinout-image-generator",
     "url": "https://github.com/lou270/pinout-image-generator",
-    "stars": 7,
+    "stars": 8,
     "pushed_at": "2026-12-06T22:12:43Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -4598,9 +4800,9 @@
     "pushed_at": "2026-05-26T10:21:37Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -4676,9 +4878,9 @@
     "pushed_at": "2026-12-09T08:06:24Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -4794,9 +4996,9 @@
     "pushed_at": "2026-12-09T06:46:23Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -4858,9 +5060,9 @@
     "pushed_at": "2026-12-09T07:23:39Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -4936,9 +5138,9 @@
     "pushed_at": "2026-12-09T07:08:43Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -5100,9 +5302,9 @@
     "pushed_at": "2026-11-29T19:00:58Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -5111,6 +5313,81 @@
     },
     "ipc": {
      "date": "2026-11-07",
+     "on_or_before": false
+    }
+   }
+  },
+  {
+   "identifier": "com.github.miniprojectdiy.kicad-auto-silkscreen",
+   "name": "Auto Silkscreen",
+   "description": "Auto-place silkscreen reference designators around courtyards (IPC API)",
+   "type": "plugin",
+   "category": "general",
+   "author": "MiniProjectDIY",
+   "license": "MIT",
+   "tags": [
+    "silkscreen",
+    "placement",
+    "pcb"
+   ],
+   "repo": {
+    "host": "github",
+    "owner": "MiniProjectDIY",
+    "name": "kicad-auto-silkscreen",
+    "url": "https://github.com/MiniProjectDIY/kicad-auto-silkscreen"
+   },
+   "status": "ipc",
+   "flags": [
+    "ipc-not-stable"
+   ],
+   "latest": {
+    "version": "0.19.1",
+    "runtime": "ipc",
+    "kicad_version": "10.0",
+    "kicad_version_max": null,
+    "status": "testing"
+   },
+   "ipc_version": {
+    "version": "0.19.1",
+    "runtime": "ipc",
+    "kicad_version": "10.0",
+    "kicad_version_max": null,
+    "status": "testing"
+   },
+   "versions": [
+    {
+     "version": "0.19.1",
+     "runtime": "ipc",
+     "kicad_version": "10.0",
+     "kicad_version_max": null,
+     "status": "testing"
+    },
+    {
+     "version": "0.19.0",
+     "runtime": "ipc",
+     "kicad_version": "10.0",
+     "kicad_version_max": null,
+     "status": "testing"
+    }
+   ],
+   "github": {
+    "full_name": "MiniProjectDIY/kicad-auto-silkscreen",
+    "url": "https://github.com/MiniProjectDIY/kicad-auto-silkscreen",
+    "stars": 0,
+    "pushed_at": "2026-12-24T04:34:30Z",
+    "archived": false,
+    "fork": false,
+    "fetched_at": "2026-12-25T11:41:00.416Z",
+    "issues": [],
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
+   },
+   "first_seen": {
+    "latest": {
+     "date": "2026-12-25",
+     "on_or_before": false
+    },
+    "ipc": {
+     "date": "2026-12-25",
      "on_or_before": false
     }
    }
@@ -5171,9 +5448,9 @@
     "pushed_at": "2026-04-08T10:28:15Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -5288,9 +5565,9 @@
     "pushed_at": "2026-04-08T10:28:42Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -5405,9 +5682,9 @@
     "pushed_at": "2026-08-23T18:27:06Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -5510,9 +5787,9 @@
     "pushed_at": "2026-05-07T12:07:10Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -5578,9 +5855,9 @@
     "pushed_at": "2026-04-08T10:27:29Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -5699,13 +5976,13 @@
    "github": {
     "full_name": "mitxela/kicad-round-tracks",
     "url": "https://github.com/mitxela/kicad-round-tracks",
-    "stars": 896,
+    "stars": 897,
     "pushed_at": "2024-12-04T21:38:13Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -5773,10 +6050,10 @@
     "full_name": "mrcpuddington/kobeestudio",
     "url": "https://github.com/mrcpuddington/kobeestudio",
     "stars": 77,
-    "pushed_at": "2026-11-11T12:50:54Z",
+    "pushed_at": "2026-12-24T14:45:15Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [
      {
       "number": 39,
@@ -5785,7 +6062,7 @@
       "is_pr": true
      }
     ],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -5841,9 +6118,9 @@
     "pushed_at": "2026-08-12T15:13:14Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -5917,9 +6194,9 @@
     "pushed_at": "2026-03-29T06:07:19Z",
     "archived": false,
     "fork": true,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -5976,9 +6253,9 @@
     "pushed_at": "2026-12-20T23:00:45Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -6052,9 +6329,9 @@
     "pushed_at": "2026-12-20T17:39:30Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -6124,9 +6401,9 @@
     "pushed_at": "2026-12-20T10:56:43Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -6165,9 +6442,9 @@
     "pushed_at": "2023-04-28T02:07:51Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": null,
@@ -6203,9 +6480,9 @@
     "pushed_at": "2023-04-28T01:37:25Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": null,
@@ -6255,9 +6532,9 @@
     "pushed_at": "2026-03-31T01:47:25Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -6310,9 +6587,9 @@
     "pushed_at": "2026-03-31T05:45:28Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -6362,12 +6639,12 @@
     "full_name": "RakTikoo/kicad-preflight",
     "url": "https://github.com/RakTikoo/kicad-preflight",
     "stars": 0,
-    "pushed_at": "2026-12-22T00:54:07Z",
+    "pushed_at": "2026-12-22T17:17:46Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -6428,13 +6705,13 @@
    "github": {
     "full_name": "riehlies/kisi",
     "url": "https://github.com/riehlies/kisi",
-    "stars": 29,
-    "pushed_at": "2026-12-20T17:44:47Z",
+    "stars": 30,
+    "pushed_at": "2026-12-25T10:57:19Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -6512,9 +6789,9 @@
     "pushed_at": "2026-03-14T08:28:18Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -6550,7 +6827,7 @@
     "latest-runtime-absent"
    ],
    "latest": {
-    "version": "3.1.0",
+    "version": "3.2.0",
     "runtime": null,
     "kicad_version": "6.0",
     "kicad_version_max": null,
@@ -6558,6 +6835,13 @@
    },
    "ipc_version": null,
    "versions": [
+    {
+     "version": "3.2.0",
+     "runtime": null,
+     "kicad_version": "6.0",
+     "kicad_version_max": null,
+     "status": "stable"
+    },
     {
      "version": "3.1.0",
      "runtime": null,
@@ -6598,16 +6882,16 @@
     "full_name": "sagarHackeD/Snap_To_Grid_KiCAD",
     "url": "https://github.com/sagarHackeD/Snap_To_Grid_KiCAD",
     "stars": 10,
-    "pushed_at": "2026-10-11T17:36:15Z",
+    "pushed_at": "2026-12-23T00:25:55Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
-     "date": "2026-10-16",
+     "date": "2026-12-25",
      "on_or_before": false
     },
     "ipc": null
@@ -6656,9 +6940,9 @@
     "pushed_at": "2024-07-13T20:31:04Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -6763,9 +7047,9 @@
     "pushed_at": "2026-11-29T10:58:20Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -6818,9 +7102,9 @@
     "pushed_at": "2024-07-31T18:27:51Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -6884,9 +7168,9 @@
     "pushed_at": "2026-10-14T07:18:12Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -6953,9 +7237,9 @@
     "pushed_at": "2026-11-20T12:02:48Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -7011,9 +7295,9 @@
     "pushed_at": "2024-05-30T16:28:33Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -7066,9 +7350,9 @@
     "pushed_at": "2026-09-28T15:39:48Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -7121,9 +7405,9 @@
     "pushed_at": "2026-09-29T11:14:58Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -7306,10 +7590,10 @@
     "full_name": "spice-projects/xyce-studio",
     "url": "https://github.com/spice-projects/xyce-studio",
     "stars": 12,
-    "pushed_at": "2026-12-21T02:54:26Z",
+    "pushed_at": "2026-12-24T02:05:04Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [
      {
       "number": 310,
@@ -7318,7 +7602,7 @@
       "is_pr": false
      }
     ],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -7389,9 +7673,9 @@
     "pushed_at": "2026-12-17T07:02:05Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -7536,13 +7820,13 @@
    "github": {
     "full_name": "Steffen-W/Import-LIB-KiCad-Plugin",
     "url": "https://github.com/Steffen-W/Import-LIB-KiCad-Plugin",
-    "stars": 281,
+    "stars": 282,
     "pushed_at": "2026-10-20T13:25:36Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -7635,9 +7919,9 @@
     "pushed_at": "2026-10-18T19:14:49Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -7717,9 +8001,9 @@
     "pushed_at": "2026-06-03T12:00:45Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -7803,9 +8087,9 @@
     "pushed_at": "2025-10-19T18:50:28Z",
     "archived": false,
     "fork": true,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -7872,9 +8156,9 @@
     "pushed_at": "2025-06-27T00:28:15Z",
     "archived": false,
     "fork": true,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -7938,9 +8222,9 @@
     "pushed_at": "2024-06-15T19:25:42Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -8014,9 +8298,9 @@
     "pushed_at": "2026-12-15T17:30:40Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -8093,9 +8377,9 @@
     "pushed_at": "2026-11-18T21:00:35Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -8156,9 +8440,9 @@
     "pushed_at": "2023-05-13T06:41:29Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -8221,9 +8505,9 @@
     "pushed_at": "2026-09-08T17:38:41Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -8298,9 +8582,9 @@
     "pushed_at": "2026-12-20T07:04:09Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -8336,7 +8620,7 @@
     "latest-declares-swig"
    ],
    "latest": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "runtime": "swig",
     "kicad_version": "8.0",
     "kicad_version_max": null,
@@ -8344,6 +8628,13 @@
    },
    "ipc_version": null,
    "versions": [
+    {
+     "version": "1.1.0",
+     "runtime": "swig",
+     "kicad_version": "8.0",
+     "kicad_version_max": null,
+     "status": "testing"
+    },
     {
      "version": "1.0.0",
      "runtime": "swig",
@@ -8355,17 +8646,17 @@
    "github": {
     "full_name": "vpkrishnakumar/pcb-assembly-guide",
     "url": "https://github.com/vpkrishnakumar/pcb-assembly-guide",
-    "stars": 3,
-    "pushed_at": "2026-11-16T19:43:30Z",
+    "stars": 4,
+    "pushed_at": "2026-12-23T20:06:38Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
-     "date": "2026-12-04",
+     "date": "2026-12-25",
      "on_or_before": false
     },
     "ipc": null
@@ -8412,11 +8703,11 @@
    "github": {
     "full_name": "weirdgyn/viastitcher",
     "url": "https://github.com/weirdgyn/viastitcher",
-    "stars": 116,
+    "stars": 117,
     "pushed_at": "2026-10-14T19:14:20Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [
      {
       "number": 65,
@@ -8425,7 +8716,7 @@
       "is_pr": false
      }
     ],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -8478,7 +8769,7 @@
     "pushed_at": "2026-11-08T17:09:48Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [
      {
       "number": 814,
@@ -8487,7 +8778,7 @@
       "is_pr": false
      }
     ],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -8544,9 +8835,9 @@
     "pushed_at": "2026-10-27T23:15:20Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -8605,9 +8896,9 @@
     "pushed_at": "2026-10-29T14:25:18Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -8723,9 +9014,9 @@
     "pushed_at": "2026-11-14T08:51:54Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -8781,9 +9072,9 @@
     "pushed_at": "2026-10-29T02:05:48Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -9010,7 +9301,7 @@
   {
    "identifier": "com.gitlab.egloff-studio.z0-field-solver",
    "name": "Z0 Field Solver",
-   "description": "Local 2D field solver: read the stackup, solve track width and gap for a target impedance (single-ended and differential), write net classes and design rules, check routed tracks. UI: English, Deutsch",
+   "description": "Deprecated: superseded by Z0 Suite (https://gitlab.com/egloff-studio/z0-suite), which combines the field solver and the board analysis in one plugin. Local 2D field solver: track width and gap for a t",
    "type": "plugin",
    "category": "general",
    "author": "Egloff Studio",
@@ -9022,21 +9313,23 @@
     "name": "z0-field-solver",
     "url": "https://gitlab.com/egloff-studio/z0-field-solver"
    },
-   "status": "ipc",
-   "flags": [],
+   "status": "ipc-check",
+   "flags": [
+    "ipc-deprecated-only"
+   ],
    "latest": {
     "version": "0.3.0",
     "runtime": "ipc",
     "kicad_version": "10.0",
     "kicad_version_max": null,
-    "status": "stable"
+    "status": "deprecated"
    },
    "ipc_version": {
     "version": "0.3.0",
     "runtime": "ipc",
     "kicad_version": "10.0",
     "kicad_version_max": null,
-    "status": "stable"
+    "status": "deprecated"
    },
    "versions": [
     {
@@ -9044,7 +9337,7 @@
      "runtime": "ipc",
      "kicad_version": "10.0",
      "kicad_version_max": null,
-     "status": "stable"
+     "status": "deprecated"
     }
    ],
    "first_seen": {
@@ -9059,9 +9352,62 @@
    }
   },
   {
+   "identifier": "com.gitlab.egloff-studio.z0-suite",
+   "name": "Z0 Suite",
+   "description": "Controlled impedance for KiCad 10 in one window: stackup, target impedance, 2D field solver, track width and diff-pair rules, plus DRC, crosstalk, TDR, eye, plane and PDN checks. 8 UI languages.",
+   "type": "plugin",
+   "category": "general",
+   "author": "Egloff Studio",
+   "license": "GPL-3.0",
+   "tags": [],
+   "repo": {
+    "host": "gitlab",
+    "owner": "egloff-studio",
+    "name": "z0-suite",
+    "url": "https://gitlab.com/egloff-studio/z0-suite"
+   },
+   "status": "ipc",
+   "flags": [
+    "ipc-not-stable"
+   ],
+   "latest": {
+    "version": "0.99.4",
+    "runtime": "ipc",
+    "kicad_version": "10.0",
+    "kicad_version_max": null,
+    "status": "testing"
+   },
+   "ipc_version": {
+    "version": "0.99.4",
+    "runtime": "ipc",
+    "kicad_version": "10.0",
+    "kicad_version_max": null,
+    "status": "testing"
+   },
+   "versions": [
+    {
+     "version": "0.99.4",
+     "runtime": "ipc",
+     "kicad_version": "10.0",
+     "kicad_version_max": null,
+     "status": "testing"
+    }
+   ],
+   "first_seen": {
+    "latest": {
+     "date": "2026-12-25",
+     "on_or_before": false
+    },
+    "ipc": {
+     "date": "2026-12-25",
+     "on_or_before": false
+    }
+   }
+  },
+  {
    "identifier": "com.gitlab.egloff-studio.z0-wavelab",
    "name": "Z0 Wavelab",
-   "description": "Simulations for routed boards: net check, TDR wave animation, Monte Carlo yield, plane slot 2D. UI: English, Deutsch, 中文.",
+   "description": "Deprecated: superseded by Z0 Suite (https://gitlab.com/egloff-studio/z0-suite), which combines the field solver and the board analysis in one plugin. Simulations for routed boards: net check, TDR wave",
    "type": "plugin",
    "category": "general",
    "author": "Egloff Studio",
@@ -9073,21 +9419,23 @@
     "name": "z0-wavelab",
     "url": "https://gitlab.com/egloff-studio/z0-wavelab"
    },
-   "status": "ipc",
-   "flags": [],
+   "status": "ipc-check",
+   "flags": [
+    "ipc-deprecated-only"
+   ],
    "latest": {
     "version": "0.4.0",
     "runtime": "ipc",
     "kicad_version": "10.0",
     "kicad_version_max": null,
-    "status": "stable"
+    "status": "deprecated"
    },
    "ipc_version": {
     "version": "0.4.0",
     "runtime": "ipc",
     "kicad_version": "10.0",
     "kicad_version_max": null,
-    "status": "stable"
+    "status": "deprecated"
    },
    "versions": [
     {
@@ -9095,7 +9443,7 @@
      "runtime": "ipc",
      "kicad_version": "10.0",
      "kicad_version_max": null,
-     "status": "stable"
+     "status": "deprecated"
     }
    ],
    "first_seen": {
@@ -9275,6 +9623,64 @@
    }
   },
   {
+   "identifier": "com.gitlab.opsfreetools.board-revision-report",
+   "name": "Board Revision Report",
+   "description": "Compare two revisions of a board and list every change.",
+   "type": "plugin",
+   "category": "general",
+   "author": "opsfreetools",
+   "license": "MIT",
+   "tags": [
+    "diff",
+    "compare",
+    "revision",
+    "git",
+    "release",
+    "review"
+   ],
+   "repo": {
+    "host": "gitlab",
+    "owner": "opsfreetools",
+    "name": "board-revision-report",
+    "url": "https://gitlab.com/opsfreetools/board-revision-report"
+   },
+   "status": "ipc",
+   "flags": [],
+   "latest": {
+    "version": "1.1.0",
+    "runtime": "ipc",
+    "kicad_version": "9.0",
+    "kicad_version_max": null,
+    "status": "stable"
+   },
+   "ipc_version": {
+    "version": "1.1.0",
+    "runtime": "ipc",
+    "kicad_version": "9.0",
+    "kicad_version_max": null,
+    "status": "stable"
+   },
+   "versions": [
+    {
+     "version": "1.1.0",
+     "runtime": "ipc",
+     "kicad_version": "9.0",
+     "kicad_version_max": null,
+     "status": "stable"
+    }
+   ],
+   "first_seen": {
+    "latest": {
+     "date": "2026-12-25",
+     "on_or_before": false
+    },
+    "ipc": {
+     "date": "2026-12-25",
+     "on_or_before": false
+    }
+   }
+  },
+  {
    "identifier": "com.impedora.board-check",
    "name": "Impedora Board check",
    "description": "Check impedance, return paths, via stubs and first-board mistakes, inside KiCad",
@@ -9302,19 +9708,26 @@
     "latest-runtime-absent"
    ],
    "latest": {
-    "version": "1.4.0",
+    "version": "1.4.1",
     "runtime": null,
     "kicad_version": "7.0",
-    "kicad_version_max": "10.99",
+    "kicad_version_max": "10.0",
     "status": "stable"
    },
    "ipc_version": null,
    "versions": [
     {
+     "version": "1.4.1",
+     "runtime": null,
+     "kicad_version": "7.0",
+     "kicad_version_max": "10.0",
+     "status": "stable"
+    },
+    {
      "version": "1.4.0",
      "runtime": null,
      "kicad_version": "7.0",
-     "kicad_version_max": "10.99",
+     "kicad_version_max": "10.0",
      "status": "stable"
     }
    ],
@@ -9322,16 +9735,16 @@
     "full_name": "impedora/kicad-plugin",
     "url": "https://github.com/impedora/kicad-plugin",
     "stars": 0,
-    "pushed_at": "2026-12-21T16:16:05Z",
+    "pushed_at": "2026-12-23T23:38:54Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
-     "date": "2026-12-21",
+     "date": "2026-12-25",
      "on_or_before": false
     },
     "ipc": null
@@ -9396,9 +9809,9 @@
     "pushed_at": "2026-12-21T08:53:14Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -9411,7 +9824,7 @@
   {
    "identifier": "com.jannelectronics.pcb-tools",
    "name": "PCB Tools",
-   "description": "Ten tools for the PCB editor in one window: vias, rounding, rotation, impedance, labels and project export.",
+   "description": "Eleven tools for the PCB editor in one window: vias, differential pairs, rounding, rotation, impedance, silkscreen and project export.",
    "type": "plugin",
    "category": "general",
    "author": "Jann Electronics",
@@ -9434,7 +9847,7 @@
     "ipc-platforms-limited"
    ],
    "latest": {
-    "version": "1.0.0",
+    "version": "1.2.0",
     "runtime": "ipc",
     "kicad_version": "10.0",
     "kicad_version_max": null,
@@ -9444,7 +9857,7 @@
     ]
    },
    "ipc_version": {
-    "version": "1.0.0",
+    "version": "1.2.0",
     "runtime": "ipc",
     "kicad_version": "10.0",
     "kicad_version_max": null,
@@ -9454,6 +9867,26 @@
     ]
    },
    "versions": [
+    {
+     "version": "1.2.0",
+     "runtime": "ipc",
+     "kicad_version": "10.0",
+     "kicad_version_max": null,
+     "status": "stable",
+     "platforms": [
+      "windows"
+     ]
+    },
+    {
+     "version": "1.1.0",
+     "runtime": "ipc",
+     "kicad_version": "10.0",
+     "kicad_version_max": null,
+     "status": "stable",
+     "platforms": [
+      "windows"
+     ]
+    },
     {
      "version": "1.0.0",
      "runtime": "ipc",
@@ -9469,20 +9902,20 @@
     "full_name": "Jann-Electronics/KicadPCBTools",
     "url": "https://github.com/Jann-Electronics/KicadPCBTools",
     "stars": 0,
-    "pushed_at": "2026-12-20T00:14:29Z",
+    "pushed_at": "2026-12-24T22:52:43Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
-     "date": "2026-12-21",
+     "date": "2026-12-25",
      "on_or_before": false
     },
     "ipc": {
-     "date": "2026-12-21",
+     "date": "2026-12-25",
      "on_or_before": false
     }
    }
@@ -9549,9 +9982,9 @@
     "pushed_at": "2026-11-30T08:03:51Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -9607,7 +10040,7 @@
     "pushed_at": "2026-05-26T15:27:43Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [
      {
       "number": 9,
@@ -9616,7 +10049,7 @@
       "is_pr": false
      }
     ],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -9703,9 +10136,9 @@
     "pushed_at": "2026-08-31T12:24:39Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -9831,9 +10264,9 @@
     "pushed_at": "2023-10-30T14:29:36Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -9935,9 +10368,9 @@
     "pushed_at": "2026-10-12T09:47:44Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -10053,11 +10486,11 @@
    "github": {
     "full_name": "openscopeproject/InteractiveHtmlBom",
     "url": "https://github.com/openscopeproject/InteractiveHtmlBom",
-    "stars": 4720,
+    "stars": 4729,
     "pushed_at": "2026-12-20T02:32:11Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [
      {
       "number": 555,
@@ -10072,7 +10505,7 @@
       "is_pr": false
      }
     ],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -10140,9 +10573,9 @@
     "pushed_at": "2024-04-18T07:19:32Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -10322,12 +10755,12 @@
     "full_name": "thanhduongvs/kicad-component-position",
     "url": "https://github.com/thanhduongvs/kicad-component-position",
     "stars": 0,
-    "pushed_at": "2026-08-29T02:13:22Z",
+    "pushed_at": "2026-12-24T05:09:57Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
@@ -10402,9 +10835,9 @@
     "pushed_at": "2026-09-10T08:05:54Z",
     "archived": false,
     "fork": false,
-    "fetched_at": "2026-12-22T11:52:33.694Z",
+    "fetched_at": "2026-12-25T11:41:00.416Z",
     "issues": [],
-    "issues_fetched_at": "2026-12-22T11:52:33.694Z"
+    "issues_fetched_at": "2026-12-25T11:41:00.416Z"
    },
    "first_seen": {
     "latest": {
